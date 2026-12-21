@@ -1,0 +1,17 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="SightLine Real GRID Audit" type="PythonConfigurationType" factoryName="Python">
+    <module name="sightline" />
+    <option name="ENV_FILES" value="" />
+    <envs>
+      <env name="STL_DATA_DIR" value="../stl-hackathon-2026-grid-starter" />
+    </envs>
+    <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$" />
+    <option name="IS_MODULE_SDK" value="true" />
+    <option name="ADD_CONTENT_ROOTS" value="true" />
+    <option name="ADD_SOURCE_ROOTS" value="true" />
+    <option name="SCRIPT_NAME" value="sightline" />
+    <option name="PARAMETERS" value="analyze --out out/real" />
+    <option name="MODULE_MODE" value="true" />
+    <method v="2" />
+  </configuration>
+</component>
