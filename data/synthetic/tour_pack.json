@@ -1,0 +1,4896 @@
+{
+  "mode": "synthetic",
+  "license_notice": "Synthetic Pro Tour Telemetry (License-Safe Public Build). Raw GRID feeds are excluded per hackathon license; drop any local GRID .jsonl file in Tab 4 for zero-upload client-side analysis.",
+  "seed": 202609,
+  "arenas": [
+    {
+      "id": "foundry",
+      "name": "Foundry",
+      "subtitle": "2-Site Mid Courtyard Arena",
+      "bounds": {
+        "minX": -3200,
+        "minY": -2800,
+        "maxX": 3200,
+        "maxY": 2800
+      },
+      "walkable_hull": [
+        [
+          -2750,
+          -2250
+        ],
+        [
+          2750,
+          -2250
+        ],
+        [
+          2850,
+          -700
+        ],
+        [
+          2350,
+          900
+        ],
+        [
+          2750,
+          2150
+        ],
+        [
+          -2750,
+          2150
+        ],
+        [
+          -2850,
+          650
+        ],
+        [
+          -2350,
+          -900
+        ]
+      ],
+      "walls": [
+        [
+          -1450,
+          -1350,
+          -1450,
+          520
+        ],
+        [
+          -320,
+          -680,
+          420,
+          -680
+        ],
+        [
+          1380,
+          -1100,
+          1380,
+          820
+        ],
+        [
+          -680,
+          880,
+          740,
+          880
+        ]
+      ],
+      "sites": [
+        {
+          "label": "A",
+          "cx": -1850,
+          "cy": 1350,
+          "radius": 620
+        },
+        {
+          "label": "B",
+          "cx": 1820,
+          "cy": 1280,
+          "radius": 620
+        }
+      ],
+      "callouts": [
+        {
+          "name": "A Main",
+          "x": -2150,
+          "y": -550
+        },
+        {
+          "name": "A Rafters",
+          "x": -1800,
+          "y": 1950
+        },
+        {
+          "name": "Mid Arch",
+          "x": -120,
+          "y": 140
+        },
+        {
+          "name": "B Link",
+          "x": 1680,
+          "y": -280
+        },
+        {
+          "name": "B Alley",
+          "x": 2120,
+          "y": 1920
+        }
+      ],
+      "floor_samples": [
+        {
+          "x": -2100,
+          "y": -600,
+          "z": 300
+        },
+        {
+          "x": -1850,
+          "y": 1350,
+          "z": 310
+        },
+        {
+          "x": -1800,
+          "y": 1950,
+          "z": 580
+        },
+        {
+          "x": 0,
+          "y": 0,
+          "z": 300
+        },
+        {
+          "x": 1820,
+          "y": 1280,
+          "z": 320
+        },
+        {
+          "x": 2100,
+          "y": -550,
+          "z": 305
+        },
+        {
+          "x": 0,
+          "y": -1800,
+          "z": 295
+        },
+        {
+          "x": 0,
+          "y": 1850,
+          "z": 410
+        }
+      ],
+      "chokes": [
+        {
+          "x": -1860,
+          "y": 180,
+          "weight": 9.2,
+          "label": "A Main Choke"
+        },
+        {
+          "x": -80,
+          "y": -140,
+          "weight": 8.6,
+          "label": "Mid Arch Mouth"
+        },
+        {
+          "x": 1760,
+          "y": 210,
+          "weight": 8.9,
+          "label": "B Link Door"
+        }
+      ]
+    },
+    {
+      "id": "meridian",
+      "name": "Meridian",
+      "subtitle": "3-Site Long Sightline Arena",
+      "bounds": {
+        "minX": -3400,
+        "minY": -2800,
+        "maxX": 3400,
+        "maxY": 2800
+      },
+      "walkable_hull": [
+        [
+          -3050,
+          -2250
+        ],
+        [
+          3050,
+          -2250
+        ],
+        [
+          3120,
+          2150
+        ],
+        [
+          -3120,
+          2150
+        ]
+      ],
+      "walls": [
+        [
+          -1750,
+          -1250,
+          -1750,
+          700
+        ],
+        [
+          -350,
+          -900,
+          -350,
+          750
+        ],
+        [
+          950,
+          -950,
+          950,
+          780
+        ],
+        [
+          2150,
+          -1100,
+          2150,
+          620
+        ]
+      ],
+      "sites": [
+        {
+          "label": "A",
+          "cx": -2320,
+          "cy": 1380,
+          "radius": 540
+        },
+        {
+          "label": "B",
+          "cx": 150,
+          "cy": 1180,
+          "radius": 520
+        },
+        {
+          "label": "C",
+          "cx": 2480,
+          "cy": 1440,
+          "radius": 560
+        }
+      ],
+      "callouts": [
+        {
+          "name": "A Long",
+          "x": -2480,
+          "y": -480
+        },
+        {
+          "name": "B Window",
+          "x": 160,
+          "y": -120
+        },
+        {
+          "name": "Garage",
+          "x": 1480,
+          "y": 120
+        },
+        {
+          "name": "C Long",
+          "x": 2620,
+          "y": -520
+        },
+        {
+          "name": "C Platform",
+          "x": 2480,
+          "y": 1820
+        }
+      ],
+      "floor_samples": [
+        {
+          "x": -2400,
+          "y": -500,
+          "z": 280
+        },
+        {
+          "x": -2320,
+          "y": 1380,
+          "z": 340
+        },
+        {
+          "x": 150,
+          "y": 1180,
+          "z": 310
+        },
+        {
+          "x": 1480,
+          "y": 120,
+          "z": 300
+        },
+        {
+          "x": 2480,
+          "y": 1440,
+          "z": 460
+        },
+        {
+          "x": 2620,
+          "y": -520,
+          "z": 280
+        },
+        {
+          "x": 0,
+          "y": -1750,
+          "z": 275
+        },
+        {
+          "x": 0,
+          "y": 1850,
+          "z": 350
+        }
+      ],
+      "chokes": [
+        {
+          "x": -2420,
+          "y": 280,
+          "weight": 8.8,
+          "label": "A Long Entry"
+        },
+        {
+          "x": 160,
+          "y": 240,
+          "weight": 8.1,
+          "label": "Mid Window"
+        },
+        {
+          "x": 2580,
+          "y": 310,
+          "weight": 9.6,
+          "label": "C Long Cubby"
+        }
+      ]
+    },
+    {
+      "id": "bastion",
+      "name": "Bastion",
+      "subtitle": "2-Site Elevated Rafters Arena",
+      "bounds": {
+        "minX": -3200,
+        "minY": -2800,
+        "maxX": 3200,
+        "maxY": 2800
+      },
+      "walkable_hull": [
+        [
+          -2800,
+          -2200
+        ],
+        [
+          2800,
+          -2200
+        ],
+        [
+          2800,
+          2150
+        ],
+        [
+          -2800,
+          2150
+        ]
+      ],
+      "walls": [
+        [
+          -1200,
+          -1050,
+          -1200,
+          740
+        ],
+        [
+          1150,
+          -1050,
+          1150,
+          740
+        ],
+        [
+          -450,
+          260,
+          450,
+          260
+        ]
+      ],
+      "sites": [
+        {
+          "label": "A",
+          "cx": -1920,
+          "cy": 1280,
+          "radius": 600
+        },
+        {
+          "label": "B",
+          "cx": 1900,
+          "cy": 1280,
+          "radius": 600
+        }
+      ],
+      "callouts": [
+        {
+          "name": "A Ramp",
+          "x": -1860,
+          "y": -320
+        },
+        {
+          "name": "A Heaven",
+          "x": -1550,
+          "y": 1820
+        },
+        {
+          "name": "Mid Mail",
+          "x": 20,
+          "y": 640
+        },
+        {
+          "name": "B Main",
+          "x": 1920,
+          "y": -350
+        },
+        {
+          "name": "B Tower",
+          "x": 1620,
+          "y": 1820
+        }
+      ],
+      "floor_samples": [
+        {
+          "x": -1920,
+          "y": -400,
+          "z": 310
+        },
+        {
+          "x": -1550,
+          "y": 1820,
+          "z": 660
+        },
+        {
+          "x": 0,
+          "y": 600,
+          "z": 480
+        },
+        {
+          "x": 1900,
+          "y": 1280,
+          "z": 330
+        },
+        {
+          "x": 1620,
+          "y": 1820,
+          "z": 640
+        },
+        {
+          "x": 1920,
+          "y": -400,
+          "z": 310
+        },
+        {
+          "x": 0,
+          "y": -1600,
+          "z": 300
+        },
+        {
+          "x": 0,
+          "y": 1900,
+          "z": 420
+        }
+      ],
+      "chokes": [
+        {
+          "x": -1910,
+          "y": 240,
+          "weight": 9.3,
+          "label": "A Ramp Neck"
+        },
+        {
+          "x": 40,
+          "y": -180,
+          "weight": 8.4,
+          "label": "Mid Split"
+        },
+        {
+          "x": 1910,
+          "y": 220,
+          "weight": 9.1,
+          "label": "B Garage Mouth"
+        }
+      ]
+    },
+    {
+      "id": "spire",
+      "name": "Spire",
+      "subtitle": "3-Site Rotating Door Arena",
+      "bounds": {
+        "minX": -3400,
+        "minY": -2800,
+        "maxX": 3400,
+        "maxY": 2800
+      },
+      "walkable_hull": [
+        [
+          -3000,
+          -2250
+        ],
+        [
+          3000,
+          -2250
+        ],
+        [
+          3050,
+          2150
+        ],
+        [
+          -3050,
+          2150
+        ]
+      ],
+      "walls": [
+        [
+          -1600,
+          -1100,
+          -1600,
+          680
+        ],
+        [
+          0,
+          -900,
+          0,
+          720
+        ],
+        [
+          1650,
+          -1100,
+          1650,
+          680
+        ]
+      ],
+      "sites": [
+        {
+          "label": "A",
+          "cx": -2280,
+          "cy": 1340,
+          "radius": 540
+        },
+        {
+          "label": "B",
+          "cx": 40,
+          "cy": 1240,
+          "radius": 520
+        },
+        {
+          "label": "C",
+          "cx": 2360,
+          "cy": 1360,
+          "radius": 540
+        }
+      ],
+      "callouts": [
+        {
+          "name": "A Rubble",
+          "x": -2280,
+          "y": -450
+        },
+        {
+          "name": "A Tree",
+          "x": -1420,
+          "y": 1150
+        },
+        {
+          "name": "B Pillars",
+          "x": 40,
+          "y": 260
+        },
+        {
+          "name": "C Mound",
+          "x": 2380,
+          "y": -460
+        },
+        {
+          "name": "C Waterfall",
+          "x": 1920,
+          "y": 1820
+        }
+      ],
+      "floor_samples": [
+        {
+          "x": -2280,
+          "y": -450,
+          "z": 290
+        },
+        {
+          "x": -2280,
+          "y": 1340,
+          "z": 350
+        },
+        {
+          "x": 40,
+          "y": 1240,
+          "z": 310
+        },
+        {
+          "x": 2360,
+          "y": 1360,
+          "z": 370
+        },
+        {
+          "x": 2380,
+          "y": -460,
+          "z": 295
+        },
+        {
+          "x": 0,
+          "y": -1700,
+          "z": 285
+        },
+        {
+          "x": 0,
+          "y": 1850,
+          "z": 340
+        }
+      ],
+      "chokes": [
+        {
+          "x": -2260,
+          "y": 320,
+          "weight": 9.4,
+          "label": "A Rubble Entry"
+        },
+        {
+          "x": 40,
+          "y": 240,
+          "weight": 8.0,
+          "label": "B Doorway"
+        },
+        {
+          "x": 2370,
+          "y": 300,
+          "weight": 9.0,
+          "label": "C Mound Arch"
+        }
+      ]
+    }
+  ],
+  "teams": [
+    {
+      "id": "vanguard-apex",
+      "name": "Vanguard Apex",
+      "league": "Americas Synthetic Tour",
+      "sniper": "Vexil",
+      "agent": "Jett"
+    },
+    {
+      "id": "solstice-gc",
+      "name": "Solstice GC",
+      "league": "Game Changers Synthetic Tour",
+      "sniper": "Nyra",
+      "agent": "Chamber"
+    },
+    {
+      "id": "kestrel-protocol",
+      "name": "Kestrel Protocol",
+      "league": "Americas Synthetic Tour",
+      "sniper": "Kairo",
+      "agent": "Yoru"
+    },
+    {
+      "id": "ironclad-five",
+      "name": "Ironclad Five",
+      "league": "Americas Synthetic Tour",
+      "sniper": "Soren",
+      "agent": "Jett"
+    },
+    {
+      "id": "azure-nine",
+      "name": "Azure Nine (Self-Scout)",
+      "league": "Americas Synthetic Tour",
+      "sniper": "Oxygene",
+      "agent": "Jett"
+    }
+  ],
+  "profiles": [
+    {
+      "key": "vanguard-apex__foundry",
+      "team_id": "vanguard-apex",
+      "team_name": "Vanguard Apex",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "foundry",
+      "arena_name": "Foundry",
+      "sniper_name": "Vexil",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Main Choke",
+      "def_op_rate": 0.56,
+      "def_op_ci95": [
+        0.441,
+        0.677
+      ],
+      "atk_op_rate": 0.24,
+      "hero_drop_rate": 0.21,
+      "league_prior": 0.34,
+      "sample_n": 64,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.462,
+      "dry_fb_n": 26,
+      "dry_fb_ci95": [
+        0.288,
+        0.645
+      ],
+      "occ_fb_rate": 0.087,
+      "occ_fb_n": 23,
+      "occ_fb_ci95": [
+        0.024,
+        0.268
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.64,
+      "repeek_rate": 0.28,
+      "anchor": {
+        "x": -1854.5,
+        "y": 1330.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -1921.8,
+          "oy": 1249.0,
+          "tx": -1886.2,
+          "ty": -534.9,
+          "weight": 2.31,
+          "t_sec": 6.1
+        },
+        {
+          "id": 2,
+          "ox": -1794.6,
+          "oy": 1267.4,
+          "tx": -1885.4,
+          "ty": -511.7,
+          "weight": 1.91,
+          "t_sec": 9.5
+        },
+        {
+          "id": 3,
+          "ox": -1818.1,
+          "oy": 1296.3,
+          "tx": -1714.4,
+          "ty": -727.6,
+          "weight": 1.55,
+          "t_sec": 5.0
+        },
+        {
+          "id": 4,
+          "ox": -1699.6,
+          "oy": 1357.3,
+          "tx": -1846.8,
+          "ty": -594.9,
+          "weight": 1.68,
+          "t_sec": 9.4
+        },
+        {
+          "id": 5,
+          "ox": -1973.4,
+          "oy": 1438.6,
+          "tx": -1803.6,
+          "ty": -564.6,
+          "weight": 1.46,
+          "t_sec": 9.9
+        },
+        {
+          "id": 6,
+          "ox": -1787.7,
+          "oy": 1240.7,
+          "tx": -2001.9,
+          "ty": -833.2,
+          "weight": 1.39,
+          "t_sec": 12.2
+        },
+        {
+          "id": 7,
+          "ox": -1948.7,
+          "oy": 1465.8,
+          "tx": -2031.2,
+          "ty": -714.6,
+          "weight": 1.6,
+          "t_sec": 5.8
+        },
+        {
+          "id": 8,
+          "ox": -2002.0,
+          "oy": 1363.8,
+          "tx": -2074.3,
+          "ty": -709.0,
+          "weight": 2.21,
+          "t_sec": 5.8
+        },
+        {
+          "id": 9,
+          "ox": -1729.3,
+          "oy": 1464.5,
+          "tx": -2007.9,
+          "ty": -724.2,
+          "weight": 1.73,
+          "t_sec": 6.5
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Main Choke",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2180.0,
+            "y": -1120.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -1740.0,
+            "y": -960.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0429,
+            "y": 0.8589,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2040.0,
+            "y": -840.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0835,
+            "y": 0.9764,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "vanguard-apex__meridian",
+      "team_id": "vanguard-apex",
+      "team_name": "Vanguard Apex",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "meridian",
+      "arena_name": "Meridian",
+      "sniper_name": "Vexil",
+      "sniper_agent": "Jett",
+      "primary_choke": "C Long Cubby",
+      "def_op_rate": 0.56,
+      "def_op_ci95": [
+        0.441,
+        0.677
+      ],
+      "atk_op_rate": 0.24,
+      "hero_drop_rate": 0.21,
+      "league_prior": 0.34,
+      "sample_n": 64,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.462,
+      "dry_fb_n": 26,
+      "dry_fb_ci95": [
+        0.288,
+        0.645
+      ],
+      "occ_fb_rate": 0.087,
+      "occ_fb_n": 23,
+      "occ_fb_ci95": [
+        0.024,
+        0.268
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.64,
+      "repeek_rate": 0.28,
+      "anchor": {
+        "x": 2525.0,
+        "y": 1460.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2367.7,
+          "oy": 1433.0,
+          "tx": 2653.8,
+          "ty": -545.9,
+          "weight": 1.56,
+          "t_sec": 9.1
+        },
+        {
+          "id": 2,
+          "ox": 2450.2,
+          "oy": 1492.5,
+          "tx": 2562.7,
+          "ty": -589.5,
+          "weight": 2.31,
+          "t_sec": 9.1
+        },
+        {
+          "id": 3,
+          "ox": 2596.0,
+          "oy": 1544.2,
+          "tx": 2566.7,
+          "ty": -384.3,
+          "weight": 2.05,
+          "t_sec": 4.2
+        },
+        {
+          "id": 4,
+          "ox": 2658.9,
+          "oy": 1400.5,
+          "tx": 2538.7,
+          "ty": -643.3,
+          "weight": 1.43,
+          "t_sec": 4.3
+        },
+        {
+          "id": 5,
+          "ox": 2407.1,
+          "oy": 1410.5,
+          "tx": 2586.0,
+          "ty": -767.3,
+          "weight": 1.61,
+          "t_sec": 13.3
+        },
+        {
+          "id": 6,
+          "ox": 2370.8,
+          "oy": 1323.6,
+          "tx": 2812.5,
+          "ty": -454.3,
+          "weight": 2.2,
+          "t_sec": 8.3
+        },
+        {
+          "id": 7,
+          "ox": 2663.8,
+          "oy": 1451.2,
+          "tx": 2793.6,
+          "ty": -586.5,
+          "weight": 2.39,
+          "t_sec": 4.2
+        },
+        {
+          "id": 8,
+          "ox": 2539.2,
+          "oy": 1440.0,
+          "tx": 2504.9,
+          "ty": -585.3,
+          "weight": 1.32,
+          "t_sec": 7.6
+        },
+        {
+          "id": 9,
+          "ox": 2369.7,
+          "oy": 1348.1,
+          "tx": 2562.2,
+          "ty": -730.3,
+          "weight": 2.19,
+          "t_sec": 8.4
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> C Long Cubby",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2260.0,
+            "y": -990.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2700.0,
+            "y": -830.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0655,
+            "y": 0.8575,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2400.0,
+            "y": -710.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0564,
+            "y": 0.9784,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "vanguard-apex__bastion",
+      "team_id": "vanguard-apex",
+      "team_name": "Vanguard Apex",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "bastion",
+      "arena_name": "Bastion",
+      "sniper_name": "Vexil",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Ramp Neck",
+      "def_op_rate": 0.56,
+      "def_op_ci95": [
+        0.441,
+        0.677
+      ],
+      "atk_op_rate": 0.24,
+      "hero_drop_rate": 0.21,
+      "league_prior": 0.34,
+      "sample_n": 64,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.5,
+      "dry_fb_n": 26,
+      "dry_fb_ci95": [
+        0.321,
+        0.679
+      ],
+      "occ_fb_rate": 0.087,
+      "occ_fb_n": 23,
+      "occ_fb_ci95": [
+        0.024,
+        0.268
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.64,
+      "repeek_rate": 0.28,
+      "anchor": {
+        "x": -1915.5,
+        "y": 1390.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -1851.8,
+          "oy": 1404.3,
+          "tx": -1814.3,
+          "ty": -819.4,
+          "weight": 1.64,
+          "t_sec": 4.7
+        },
+        {
+          "id": 2,
+          "ox": -2021.8,
+          "oy": 1424.8,
+          "tx": -2090.9,
+          "ty": -826.9,
+          "weight": 1.38,
+          "t_sec": 12.9
+        },
+        {
+          "id": 3,
+          "ox": -1938.7,
+          "oy": 1502.5,
+          "tx": -1961.6,
+          "ty": -747.2,
+          "weight": 1.85,
+          "t_sec": 12.5
+        },
+        {
+          "id": 4,
+          "ox": -2005.0,
+          "oy": 1404.4,
+          "tx": -1974.6,
+          "ty": -524.3,
+          "weight": 1.7,
+          "t_sec": 5.1
+        },
+        {
+          "id": 5,
+          "ox": -2035.4,
+          "oy": 1268.2,
+          "tx": -1840.8,
+          "ty": -714.1,
+          "weight": 1.51,
+          "t_sec": 13.0
+        },
+        {
+          "id": 6,
+          "ox": -1965.7,
+          "oy": 1256.3,
+          "tx": -1953.7,
+          "ty": -635.4,
+          "weight": 2.24,
+          "t_sec": 14.2
+        },
+        {
+          "id": 7,
+          "ox": -1832.2,
+          "oy": 1292.5,
+          "tx": -1735.1,
+          "ty": -470.9,
+          "weight": 2.34,
+          "t_sec": 10.5
+        },
+        {
+          "id": 8,
+          "ox": -1885.9,
+          "oy": 1350.1,
+          "tx": -1776.6,
+          "ty": -453.4,
+          "weight": 2.19,
+          "t_sec": 5.2
+        },
+        {
+          "id": 9,
+          "ox": -2000.6,
+          "oy": 1528.3,
+          "tx": -1810.7,
+          "ty": -649.9,
+          "weight": 1.24,
+          "t_sec": 7.1
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Ramp Neck",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2230.0,
+            "y": -1060.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -1790.0,
+            "y": -900.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0471,
+            "y": 0.8587,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2090.0,
+            "y": -780.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0786,
+            "y": 0.9768,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "vanguard-apex__spire",
+      "team_id": "vanguard-apex",
+      "team_name": "Vanguard Apex",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "spire",
+      "arena_name": "Spire",
+      "sniper_name": "Vexil",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Rubble Entry",
+      "def_op_rate": 0.56,
+      "def_op_ci95": [
+        0.441,
+        0.677
+      ],
+      "atk_op_rate": 0.24,
+      "hero_drop_rate": 0.21,
+      "league_prior": 0.34,
+      "sample_n": 64,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.5,
+      "dry_fb_n": 26,
+      "dry_fb_ci95": [
+        0.321,
+        0.679
+      ],
+      "occ_fb_rate": 0.087,
+      "occ_fb_n": 23,
+      "occ_fb_ci95": [
+        0.024,
+        0.268
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.64,
+      "repeek_rate": 0.28,
+      "anchor": {
+        "x": -2271.0,
+        "y": 1470.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -2133.5,
+          "oy": 1545.3,
+          "tx": -2326.7,
+          "ty": -544.7,
+          "weight": 1.35,
+          "t_sec": 5.6
+        },
+        {
+          "id": 2,
+          "ox": -2319.5,
+          "oy": 1590.4,
+          "tx": -2224.1,
+          "ty": -513.7,
+          "weight": 1.72,
+          "t_sec": 8.5
+        },
+        {
+          "id": 3,
+          "ox": -2253.5,
+          "oy": 1385.4,
+          "tx": -2231.7,
+          "ty": -465.8,
+          "weight": 1.93,
+          "t_sec": 7.3
+        },
+        {
+          "id": 4,
+          "ox": -2195.5,
+          "oy": 1516.8,
+          "tx": -2336.0,
+          "ty": -735.1,
+          "weight": 2.06,
+          "t_sec": 4.4
+        },
+        {
+          "id": 5,
+          "ox": -2247.0,
+          "oy": 1532.4,
+          "tx": -2316.2,
+          "ty": -404.8,
+          "weight": 1.73,
+          "t_sec": 5.0
+        },
+        {
+          "id": 6,
+          "ox": -2141.8,
+          "oy": 1375.1,
+          "tx": -2384.4,
+          "ty": -375.2,
+          "weight": 1.5,
+          "t_sec": 10.4
+        },
+        {
+          "id": 7,
+          "ox": -2294.5,
+          "oy": 1384.2,
+          "tx": -2306.8,
+          "ty": -549.4,
+          "weight": 1.59,
+          "t_sec": 4.4
+        },
+        {
+          "id": 8,
+          "ox": -2170.4,
+          "oy": 1359.6,
+          "tx": -2420.6,
+          "ty": -526.5,
+          "weight": 1.39,
+          "t_sec": 7.4
+        },
+        {
+          "id": 9,
+          "ox": -2325.6,
+          "oy": 1443.4,
+          "tx": -2441.6,
+          "ty": -691.9,
+          "weight": 1.29,
+          "t_sec": 11.3
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Rubble Entry",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2580.0,
+            "y": -980.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2140.0,
+            "y": -820.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0491,
+            "y": 0.8586,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2440.0,
+            "y": -700.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0761,
+            "y": 0.977,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "solstice-gc__foundry",
+      "team_id": "solstice-gc",
+      "team_name": "Solstice GC",
+      "league": "Game Changers Synthetic Tour",
+      "arena_id": "foundry",
+      "arena_name": "Foundry",
+      "sniper_name": "Nyra",
+      "sniper_agent": "Chamber",
+      "primary_choke": "Mid Arch Mouth",
+      "def_op_rate": 0.62,
+      "def_op_ci95": [
+        0.492,
+        0.734
+      ],
+      "atk_op_rate": 0.19,
+      "hero_drop_rate": 0.26,
+      "league_prior": 0.34,
+      "sample_n": 58,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.458,
+      "dry_fb_n": 24,
+      "dry_fb_ci95": [
+        0.279,
+        0.649
+      ],
+      "occ_fb_rate": 0.05,
+      "occ_fb_n": 20,
+      "occ_fb_ci95": [
+        0.009,
+        0.236
+      ],
+      "escape_ability": "rendezvous",
+      "median_escape_sec": 0.52,
+      "repeek_rate": 0.19,
+      "anchor": {
+        "x": 965.0,
+        "y": 1010.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 1081.1,
+          "oy": 908.8,
+          "tx": -40.3,
+          "ty": -1097.9,
+          "weight": 1.46,
+          "t_sec": 7.0
+        },
+        {
+          "id": 2,
+          "ox": 924.6,
+          "oy": 1038.3,
+          "tx": 109.5,
+          "ty": -1143.5,
+          "weight": 1.25,
+          "t_sec": 10.0
+        },
+        {
+          "id": 3,
+          "ox": 891.6,
+          "oy": 971.0,
+          "tx": -92.5,
+          "ty": -1032.8,
+          "weight": 2.17,
+          "t_sec": 7.2
+        },
+        {
+          "id": 4,
+          "ox": 1093.4,
+          "oy": 1023.3,
+          "tx": 76.9,
+          "ty": -1110.9,
+          "weight": 1.94,
+          "t_sec": 8.5
+        },
+        {
+          "id": 5,
+          "ox": 885.3,
+          "oy": 1132.1,
+          "tx": -245.1,
+          "ty": -1194.4,
+          "weight": 2.08,
+          "t_sec": 6.3
+        },
+        {
+          "id": 6,
+          "ox": 1027.4,
+          "oy": 986.4,
+          "tx": -24.9,
+          "ty": -968.7,
+          "weight": 2.2,
+          "t_sec": 11.3
+        },
+        {
+          "id": 7,
+          "ox": 980.3,
+          "oy": 938.5,
+          "tx": -265.7,
+          "ty": -941.5,
+          "weight": 2.27,
+          "t_sec": 7.4
+        },
+        {
+          "id": 8,
+          "ox": 977.5,
+          "oy": 908.0,
+          "tx": 154.9,
+          "ty": -1126.1,
+          "weight": 1.23,
+          "t_sec": 7.2
+        },
+        {
+          "id": 9,
+          "ox": 892.6,
+          "oy": 1099.8,
+          "tx": 96.0,
+          "ty": -876.8,
+          "weight": 1.47,
+          "t_sec": 8.1
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> Mid Arch Mouth",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -400.0,
+            "y": -1440.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 40.0,
+            "y": -1280.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": 0.3221,
+            "y": 0.7974,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -260.0,
+            "y": -1160.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.4818,
+            "y": 0.8534,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "solstice-gc__meridian",
+      "team_id": "solstice-gc",
+      "team_name": "Solstice GC",
+      "league": "Game Changers Synthetic Tour",
+      "arena_id": "meridian",
+      "arena_name": "Meridian",
+      "sniper_name": "Nyra",
+      "sniper_agent": "Chamber",
+      "primary_choke": "C Long Cubby",
+      "def_op_rate": 0.62,
+      "def_op_ci95": [
+        0.492,
+        0.734
+      ],
+      "atk_op_rate": 0.19,
+      "hero_drop_rate": 0.26,
+      "league_prior": 0.34,
+      "sample_n": 58,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.5,
+      "dry_fb_n": 24,
+      "dry_fb_ci95": [
+        0.314,
+        0.686
+      ],
+      "occ_fb_rate": 0.1,
+      "occ_fb_n": 20,
+      "occ_fb_ci95": [
+        0.028,
+        0.301
+      ],
+      "escape_ability": "rendezvous",
+      "median_escape_sec": 0.52,
+      "repeek_rate": 0.19,
+      "anchor": {
+        "x": 2525.0,
+        "y": 1460.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2439.7,
+          "oy": 1589.9,
+          "tx": 2567.6,
+          "ty": -468.0,
+          "weight": 1.2,
+          "t_sec": 14.4
+        },
+        {
+          "id": 2,
+          "ox": 2518.4,
+          "oy": 1462.3,
+          "tx": 2531.6,
+          "ty": -414.0,
+          "weight": 1.75,
+          "t_sec": 7.3
+        },
+        {
+          "id": 3,
+          "ox": 2480.2,
+          "oy": 1399.8,
+          "tx": 2681.8,
+          "ty": -538.5,
+          "weight": 1.47,
+          "t_sec": 6.4
+        },
+        {
+          "id": 4,
+          "ox": 2439.9,
+          "oy": 1517.7,
+          "tx": 2748.8,
+          "ty": -619.2,
+          "weight": 1.45,
+          "t_sec": 13.6
+        },
+        {
+          "id": 5,
+          "ox": 2546.5,
+          "oy": 1413.3,
+          "tx": 2633.0,
+          "ty": -660.6,
+          "weight": 2.04,
+          "t_sec": 9.8
+        },
+        {
+          "id": 6,
+          "ox": 2554.3,
+          "oy": 1483.8,
+          "tx": 2568.0,
+          "ty": -471.6,
+          "weight": 1.83,
+          "t_sec": 14.0
+        },
+        {
+          "id": 7,
+          "ox": 2367.0,
+          "oy": 1585.8,
+          "tx": 2416.5,
+          "ty": -655.3,
+          "weight": 1.43,
+          "t_sec": 11.5
+        },
+        {
+          "id": 8,
+          "ox": 2628.1,
+          "oy": 1566.6,
+          "tx": 2742.2,
+          "ty": -716.6,
+          "weight": 1.91,
+          "t_sec": 7.5
+        },
+        {
+          "id": 9,
+          "ox": 2506.8,
+          "oy": 1374.7,
+          "tx": 2752.7,
+          "ty": -389.3,
+          "weight": 1.38,
+          "t_sec": 13.6
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> C Long Cubby",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2260.0,
+            "y": -990.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2700.0,
+            "y": -830.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0655,
+            "y": 0.8575,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2400.0,
+            "y": -710.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0564,
+            "y": 0.9784,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "solstice-gc__bastion",
+      "team_id": "solstice-gc",
+      "team_name": "Solstice GC",
+      "league": "Game Changers Synthetic Tour",
+      "arena_id": "bastion",
+      "arena_name": "Bastion",
+      "sniper_name": "Nyra",
+      "sniper_agent": "Chamber",
+      "primary_choke": "B Garage Mouth",
+      "def_op_rate": 0.62,
+      "def_op_ci95": [
+        0.492,
+        0.734
+      ],
+      "atk_op_rate": 0.19,
+      "hero_drop_rate": 0.26,
+      "league_prior": 0.34,
+      "sample_n": 58,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.458,
+      "dry_fb_n": 24,
+      "dry_fb_ci95": [
+        0.279,
+        0.649
+      ],
+      "occ_fb_rate": 0.05,
+      "occ_fb_n": 20,
+      "occ_fb_ci95": [
+        0.009,
+        0.236
+      ],
+      "escape_ability": "rendezvous",
+      "median_escape_sec": 0.52,
+      "repeek_rate": 0.19,
+      "anchor": {
+        "x": 1904.5,
+        "y": 1370.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2061.0,
+          "oy": 1305.8,
+          "tx": 1979.0,
+          "ty": -651.6,
+          "weight": 1.71,
+          "t_sec": 13.7
+        },
+        {
+          "id": 2,
+          "ox": 1945.9,
+          "oy": 1247.0,
+          "tx": 1896.3,
+          "ty": -777.7,
+          "weight": 2.06,
+          "t_sec": 10.1
+        },
+        {
+          "id": 3,
+          "ox": 1797.3,
+          "oy": 1447.3,
+          "tx": 2068.4,
+          "ty": -668.8,
+          "weight": 2.32,
+          "t_sec": 9.2
+        },
+        {
+          "id": 4,
+          "ox": 1757.4,
+          "oy": 1431.9,
+          "tx": 1918.6,
+          "ty": -686.8,
+          "weight": 1.87,
+          "t_sec": 8.1
+        },
+        {
+          "id": 5,
+          "ox": 1753.0,
+          "oy": 1374.9,
+          "tx": 1982.7,
+          "ty": -494.1,
+          "weight": 1.46,
+          "t_sec": 12.3
+        },
+        {
+          "id": 6,
+          "ox": 1995.9,
+          "oy": 1465.2,
+          "tx": 1872.6,
+          "ty": -502.1,
+          "weight": 2.24,
+          "t_sec": 4.5
+        },
+        {
+          "id": 7,
+          "ox": 1883.0,
+          "oy": 1294.4,
+          "tx": 1867.3,
+          "ty": -733.8,
+          "weight": 1.22,
+          "t_sec": 12.1
+        },
+        {
+          "id": 8,
+          "ox": 1930.8,
+          "oy": 1379.0,
+          "tx": 1742.3,
+          "ty": -640.0,
+          "weight": 1.82,
+          "t_sec": 8.2
+        },
+        {
+          "id": 9,
+          "ox": 1795.4,
+          "oy": 1322.1,
+          "tx": 1811.3,
+          "ty": -547.1,
+          "weight": 2.23,
+          "t_sec": 6.3
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> B Garage Mouth",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1590.0,
+            "y": -1080.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2030.0,
+            "y": -920.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0471,
+            "y": 0.8587,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1730.0,
+            "y": -800.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0786,
+            "y": 0.9768,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "solstice-gc__spire",
+      "team_id": "solstice-gc",
+      "team_name": "Solstice GC",
+      "league": "Game Changers Synthetic Tour",
+      "arena_id": "spire",
+      "arena_name": "Spire",
+      "sniper_name": "Nyra",
+      "sniper_agent": "Chamber",
+      "primary_choke": "C Mound Arch",
+      "def_op_rate": 0.62,
+      "def_op_ci95": [
+        0.492,
+        0.734
+      ],
+      "atk_op_rate": 0.19,
+      "hero_drop_rate": 0.26,
+      "league_prior": 0.34,
+      "sample_n": 58,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.417,
+      "dry_fb_n": 24,
+      "dry_fb_ci95": [
+        0.245,
+        0.612
+      ],
+      "occ_fb_rate": 0.1,
+      "occ_fb_n": 20,
+      "occ_fb_ci95": [
+        0.028,
+        0.301
+      ],
+      "escape_ability": "rendezvous",
+      "median_escape_sec": 0.52,
+      "repeek_rate": 0.19,
+      "anchor": {
+        "x": 2364.5,
+        "y": 1450.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2412.6,
+          "oy": 1452.0,
+          "tx": 2185.4,
+          "ty": -592.7,
+          "weight": 1.89,
+          "t_sec": 7.3
+        },
+        {
+          "id": 2,
+          "ox": 2492.8,
+          "oy": 1437.0,
+          "tx": 2419.3,
+          "ty": -687.2,
+          "weight": 2.02,
+          "t_sec": 11.4
+        },
+        {
+          "id": 3,
+          "ox": 2312.1,
+          "oy": 1531.0,
+          "tx": 2485.7,
+          "ty": -503.9,
+          "weight": 1.89,
+          "t_sec": 14.7
+        },
+        {
+          "id": 4,
+          "ox": 2333.1,
+          "oy": 1496.5,
+          "tx": 2351.1,
+          "ty": -574.5,
+          "weight": 1.82,
+          "t_sec": 5.9
+        },
+        {
+          "id": 5,
+          "ox": 2430.5,
+          "oy": 1392.1,
+          "tx": 2279.6,
+          "ty": -754.6,
+          "weight": 2.25,
+          "t_sec": 13.8
+        },
+        {
+          "id": 6,
+          "ox": 2208.3,
+          "oy": 1396.3,
+          "tx": 2223.5,
+          "ty": -441.8,
+          "weight": 1.27,
+          "t_sec": 9.3
+        },
+        {
+          "id": 7,
+          "ox": 2290.1,
+          "oy": 1387.2,
+          "tx": 2454.2,
+          "ty": -695.9,
+          "weight": 2.29,
+          "t_sec": 5.9
+        },
+        {
+          "id": 8,
+          "ox": 2418.5,
+          "oy": 1384.2,
+          "tx": 2377.1,
+          "ty": -598.6,
+          "weight": 1.59,
+          "t_sec": 12.2
+        },
+        {
+          "id": 9,
+          "ox": 2287.3,
+          "oy": 1529.6,
+          "tx": 2204.7,
+          "ty": -595.0,
+          "weight": 1.49,
+          "t_sec": 6.6
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> C Mound Arch",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2050.0,
+            "y": -1000.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2490.0,
+            "y": -840.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0471,
+            "y": 0.8587,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2190.0,
+            "y": -720.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0786,
+            "y": 0.9768,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "kestrel-protocol__foundry",
+      "team_id": "kestrel-protocol",
+      "team_name": "Kestrel Protocol",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "foundry",
+      "arena_name": "Foundry",
+      "sniper_name": "Kairo",
+      "sniper_agent": "Yoru",
+      "primary_choke": "B Link Door",
+      "def_op_rate": 0.44,
+      "def_op_ci95": [
+        0.316,
+        0.577
+      ],
+      "atk_op_rate": 0.29,
+      "hero_drop_rate": 0.16,
+      "league_prior": 0.34,
+      "sample_n": 52,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.429,
+      "dry_fb_n": 21,
+      "dry_fb_ci95": [
+        0.245,
+        0.635
+      ],
+      "occ_fb_rate": 0.111,
+      "occ_fb_n": 18,
+      "occ_fb_ci95": [
+        0.031,
+        0.328
+      ],
+      "escape_ability": "gatecrash",
+      "median_escape_sec": 0.78,
+      "repeek_rate": 0.34,
+      "anchor": {
+        "x": 1793.0,
+        "y": 1360.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 1951.0,
+          "oy": 1285.2,
+          "tx": 1874.1,
+          "ty": -526.5,
+          "weight": 2.27,
+          "t_sec": 14.7
+        },
+        {
+          "id": 2,
+          "ox": 1786.8,
+          "oy": 1455.7,
+          "tx": 1921.9,
+          "ty": -686.9,
+          "weight": 1.95,
+          "t_sec": 12.5
+        },
+        {
+          "id": 3,
+          "ox": 1640.6,
+          "oy": 1418.6,
+          "tx": 1650.4,
+          "ty": -686.9,
+          "weight": 1.38,
+          "t_sec": 11.6
+        },
+        {
+          "id": 4,
+          "ox": 1693.3,
+          "oy": 1320.7,
+          "tx": 1887.7,
+          "ty": -752.3,
+          "weight": 1.94,
+          "t_sec": 4.3
+        },
+        {
+          "id": 5,
+          "ox": 1862.5,
+          "oy": 1233.7,
+          "tx": 1899.6,
+          "ty": -511.0,
+          "weight": 1.22,
+          "t_sec": 12.8
+        },
+        {
+          "id": 6,
+          "ox": 1717.7,
+          "oy": 1316.8,
+          "tx": 1791.2,
+          "ty": -642.1,
+          "weight": 2.02,
+          "t_sec": 14.7
+        },
+        {
+          "id": 7,
+          "ox": 1753.5,
+          "oy": 1403.2,
+          "tx": 1743.1,
+          "ty": -741.2,
+          "weight": 1.22,
+          "t_sec": 13.1
+        },
+        {
+          "id": 8,
+          "ox": 1913.1,
+          "oy": 1482.2,
+          "tx": 1985.2,
+          "ty": -588.5,
+          "weight": 1.44,
+          "t_sec": 9.6
+        },
+        {
+          "id": 9,
+          "ox": 1862.2,
+          "oy": 1345.1,
+          "tx": 1973.6,
+          "ty": -709.7,
+          "weight": 1.35,
+          "t_sec": 10.7
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> B Link Door",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1440.0,
+            "y": -1090.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1880.0,
+            "y": -930.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0326,
+            "y": 0.8594,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1580.0,
+            "y": -810.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0957,
+            "y": 0.9753,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "kestrel-protocol__meridian",
+      "team_id": "kestrel-protocol",
+      "team_name": "Kestrel Protocol",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "meridian",
+      "arena_name": "Meridian",
+      "sniper_name": "Kairo",
+      "sniper_agent": "Yoru",
+      "primary_choke": "A Long Entry",
+      "def_op_rate": 0.44,
+      "def_op_ci95": [
+        0.316,
+        0.577
+      ],
+      "atk_op_rate": 0.29,
+      "hero_drop_rate": 0.16,
+      "league_prior": 0.34,
+      "sample_n": 52,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.476,
+      "dry_fb_n": 21,
+      "dry_fb_ci95": [
+        0.283,
+        0.676
+      ],
+      "occ_fb_rate": 0.111,
+      "occ_fb_n": 18,
+      "occ_fb_ci95": [
+        0.031,
+        0.328
+      ],
+      "escape_ability": "gatecrash",
+      "median_escape_sec": 0.78,
+      "repeek_rate": 0.34,
+      "anchor": {
+        "x": -2365.0,
+        "y": 1430.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -2523.6,
+          "oy": 1362.7,
+          "tx": -2523.0,
+          "ty": -682.3,
+          "weight": 1.25,
+          "t_sec": 8.0
+        },
+        {
+          "id": 2,
+          "ox": -2216.4,
+          "oy": 1357.0,
+          "tx": -2193.9,
+          "ty": -422.5,
+          "weight": 1.95,
+          "t_sec": 10.6
+        },
+        {
+          "id": 3,
+          "ox": -2278.5,
+          "oy": 1435.5,
+          "tx": -2517.9,
+          "ty": -738.7,
+          "weight": 1.77,
+          "t_sec": 4.3
+        },
+        {
+          "id": 4,
+          "ox": -2327.4,
+          "oy": 1356.6,
+          "tx": -2448.0,
+          "ty": -677.5,
+          "weight": 1.99,
+          "t_sec": 12.0
+        },
+        {
+          "id": 5,
+          "ox": -2382.3,
+          "oy": 1324.0,
+          "tx": -2516.1,
+          "ty": -526.4,
+          "weight": 2.38,
+          "t_sec": 12.5
+        },
+        {
+          "id": 6,
+          "ox": -2247.5,
+          "oy": 1435.1,
+          "tx": -2376.1,
+          "ty": -707.1,
+          "weight": 2.14,
+          "t_sec": 10.4
+        },
+        {
+          "id": 7,
+          "ox": -2507.2,
+          "oy": 1370.1,
+          "tx": -2283.0,
+          "ty": -640.0,
+          "weight": 2.27,
+          "t_sec": 7.4
+        },
+        {
+          "id": 8,
+          "ox": -2211.3,
+          "oy": 1497.9,
+          "tx": -2427.5,
+          "ty": -537.1,
+          "weight": 2.38,
+          "t_sec": 10.0
+        },
+        {
+          "id": 9,
+          "ox": -2432.5,
+          "oy": 1473.5,
+          "tx": -2645.9,
+          "ty": -445.3,
+          "weight": 1.53,
+          "t_sec": 13.6
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Long Entry",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2740.0,
+            "y": -1020.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2300.0,
+            "y": -860.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0244,
+            "y": 0.8597,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2600.0,
+            "y": -740.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.1055,
+            "y": 0.9743,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "kestrel-protocol__bastion",
+      "team_id": "kestrel-protocol",
+      "team_name": "Kestrel Protocol",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "bastion",
+      "arena_name": "Bastion",
+      "sniper_name": "Kairo",
+      "sniper_agent": "Yoru",
+      "primary_choke": "Mid Split",
+      "def_op_rate": 0.44,
+      "def_op_ci95": [
+        0.316,
+        0.577
+      ],
+      "atk_op_rate": 0.29,
+      "hero_drop_rate": 0.16,
+      "league_prior": 0.34,
+      "sample_n": 52,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.429,
+      "dry_fb_n": 21,
+      "dry_fb_ci95": [
+        0.245,
+        0.635
+      ],
+      "occ_fb_rate": 0.111,
+      "occ_fb_n": 18,
+      "occ_fb_ci95": [
+        0.031,
+        0.328
+      ],
+      "escape_ability": "gatecrash",
+      "median_escape_sec": 0.78,
+      "repeek_rate": 0.34,
+      "anchor": {
+        "x": 1063.0,
+        "y": 970.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 915.8,
+          "oy": 859.9,
+          "tx": 14.6,
+          "ty": -1226.8,
+          "weight": 1.96,
+          "t_sec": 11.1
+        },
+        {
+          "id": 2,
+          "ox": 1203.3,
+          "oy": 988.8,
+          "tx": -197.3,
+          "ty": -1076.4,
+          "weight": 1.96,
+          "t_sec": 4.5
+        },
+        {
+          "id": 3,
+          "ox": 974.4,
+          "oy": 1057.3,
+          "tx": 244.1,
+          "ty": -1044.7,
+          "weight": 1.6,
+          "t_sec": 11.2
+        },
+        {
+          "id": 4,
+          "ox": 1161.9,
+          "oy": 1000.0,
+          "tx": 216.5,
+          "ty": -1021.5,
+          "weight": 1.4,
+          "t_sec": 11.7
+        },
+        {
+          "id": 5,
+          "ox": 1051.5,
+          "oy": 1093.0,
+          "tx": 244.9,
+          "ty": -876.0,
+          "weight": 1.84,
+          "t_sec": 12.2
+        },
+        {
+          "id": 6,
+          "ox": 1139.1,
+          "oy": 914.4,
+          "tx": 242.6,
+          "ty": -1030.3,
+          "weight": 2.24,
+          "t_sec": 7.1
+        },
+        {
+          "id": 7,
+          "ox": 1168.1,
+          "oy": 1011.9,
+          "tx": 13.4,
+          "ty": -947.6,
+          "weight": 1.56,
+          "t_sec": 13.8
+        },
+        {
+          "id": 8,
+          "ox": 1166.9,
+          "oy": 901.0,
+          "tx": 260.9,
+          "ty": -987.7,
+          "weight": 1.78,
+          "t_sec": 9.3
+        },
+        {
+          "id": 9,
+          "ox": 1150.5,
+          "oy": 1068.2,
+          "tx": -185.2,
+          "ty": -867.5,
+          "weight": 2.25,
+          "t_sec": 8.6
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> Mid Split",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -280.0,
+            "y": -1480.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 160.0,
+            "y": -1320.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": 0.3155,
+            "y": 0.8,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -140.0,
+            "y": -1200.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.4752,
+            "y": 0.8571,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "kestrel-protocol__spire",
+      "team_id": "kestrel-protocol",
+      "team_name": "Kestrel Protocol",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "spire",
+      "arena_name": "Spire",
+      "sniper_name": "Kairo",
+      "sniper_agent": "Yoru",
+      "primary_choke": "A Rubble Entry",
+      "def_op_rate": 0.44,
+      "def_op_ci95": [
+        0.316,
+        0.577
+      ],
+      "atk_op_rate": 0.29,
+      "hero_drop_rate": 0.16,
+      "league_prior": 0.34,
+      "sample_n": 52,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.429,
+      "dry_fb_n": 21,
+      "dry_fb_ci95": [
+        0.245,
+        0.635
+      ],
+      "occ_fb_rate": 0.111,
+      "occ_fb_n": 18,
+      "occ_fb_ci95": [
+        0.031,
+        0.328
+      ],
+      "escape_ability": "gatecrash",
+      "median_escape_sec": 0.78,
+      "repeek_rate": 0.34,
+      "anchor": {
+        "x": -2271.0,
+        "y": 1470.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -2193.4,
+          "oy": 1368.0,
+          "tx": -2235.8,
+          "ty": -723.9,
+          "weight": 1.28,
+          "t_sec": 4.7
+        },
+        {
+          "id": 2,
+          "ox": -2399.8,
+          "oy": 1424.4,
+          "tx": -2071.7,
+          "ty": -551.0,
+          "weight": 2.13,
+          "t_sec": 9.5
+        },
+        {
+          "id": 3,
+          "ox": -2190.2,
+          "oy": 1587.5,
+          "tx": -2227.8,
+          "ty": -736.4,
+          "weight": 2.14,
+          "t_sec": 12.4
+        },
+        {
+          "id": 4,
+          "ox": -2343.8,
+          "oy": 1595.5,
+          "tx": -2307.2,
+          "ty": -747.5,
+          "weight": 1.84,
+          "t_sec": 4.3
+        },
+        {
+          "id": 5,
+          "ox": -2248.0,
+          "oy": 1337.5,
+          "tx": -2303.0,
+          "ty": -594.8,
+          "weight": 1.66,
+          "t_sec": 5.5
+        },
+        {
+          "id": 6,
+          "ox": -2307.3,
+          "oy": 1397.3,
+          "tx": -2043.5,
+          "ty": -618.9,
+          "weight": 2.27,
+          "t_sec": 11.0
+        },
+        {
+          "id": 7,
+          "ox": -2368.1,
+          "oy": 1567.2,
+          "tx": -2396.1,
+          "ty": -541.5,
+          "weight": 1.75,
+          "t_sec": 6.0
+        },
+        {
+          "id": 8,
+          "ox": -2259.6,
+          "oy": 1482.7,
+          "tx": -2029.1,
+          "ty": -458.4,
+          "weight": 2.15,
+          "t_sec": 5.1
+        },
+        {
+          "id": 9,
+          "ox": -2126.9,
+          "oy": 1506.4,
+          "tx": -2416.3,
+          "ty": -460.8,
+          "weight": 1.5,
+          "t_sec": 8.7
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Rubble Entry",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2580.0,
+            "y": -980.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2140.0,
+            "y": -820.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0491,
+            "y": 0.8586,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2440.0,
+            "y": -700.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0761,
+            "y": 0.977,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "ironclad-five__foundry",
+      "team_id": "ironclad-five",
+      "team_name": "Ironclad Five",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "foundry",
+      "arena_name": "Foundry",
+      "sniper_name": "Soren",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Main Choke",
+      "def_op_rate": 0.49,
+      "def_op_ci95": [
+        0.361,
+        0.639
+      ],
+      "atk_op_rate": 0.18,
+      "hero_drop_rate": 0.19,
+      "league_prior": 0.34,
+      "sample_n": 46,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.421,
+      "dry_fb_n": 19,
+      "dry_fb_ci95": [
+        0.231,
+        0.637
+      ],
+      "occ_fb_rate": 0.125,
+      "occ_fb_n": 16,
+      "occ_fb_ci95": [
+        0.035,
+        0.36
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.71,
+      "repeek_rate": 0.23,
+      "anchor": {
+        "x": -1854.5,
+        "y": 1330.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -1914.6,
+          "oy": 1334.4,
+          "tx": -2071.4,
+          "ty": -703.0,
+          "weight": 1.65,
+          "t_sec": 5.7
+        },
+        {
+          "id": 2,
+          "ox": -1870.4,
+          "oy": 1425.5,
+          "tx": -2062.0,
+          "ty": -533.2,
+          "weight": 2.39,
+          "t_sec": 6.6
+        },
+        {
+          "id": 3,
+          "ox": -1957.9,
+          "oy": 1327.1,
+          "tx": -1993.0,
+          "ty": -612.3,
+          "weight": 1.58,
+          "t_sec": 12.2
+        },
+        {
+          "id": 4,
+          "ox": -1823.4,
+          "oy": 1439.8,
+          "tx": -1708.7,
+          "ty": -739.4,
+          "weight": 2.04,
+          "t_sec": 12.4
+        },
+        {
+          "id": 5,
+          "ox": -1695.3,
+          "oy": 1451.2,
+          "tx": -1962.2,
+          "ty": -737.0,
+          "weight": 1.9,
+          "t_sec": 9.9
+        },
+        {
+          "id": 6,
+          "ox": -1731.5,
+          "oy": 1324.3,
+          "tx": -1705.8,
+          "ty": -760.6,
+          "weight": 1.24,
+          "t_sec": 14.8
+        },
+        {
+          "id": 7,
+          "ox": -1715.3,
+          "oy": 1424.6,
+          "tx": -2065.4,
+          "ty": -887.6,
+          "weight": 1.62,
+          "t_sec": 7.0
+        },
+        {
+          "id": 8,
+          "ox": -1712.2,
+          "oy": 1312.7,
+          "tx": -1766.7,
+          "ty": -517.9,
+          "weight": 1.66,
+          "t_sec": 13.3
+        },
+        {
+          "id": 9,
+          "ox": -1835.9,
+          "oy": 1389.4,
+          "tx": -1705.2,
+          "ty": -716.5,
+          "weight": 2.28,
+          "t_sec": 4.4
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Main Choke",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2180.0,
+            "y": -1120.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -1740.0,
+            "y": -960.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0429,
+            "y": 0.8589,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2040.0,
+            "y": -840.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0835,
+            "y": 0.9764,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "ironclad-five__meridian",
+      "team_id": "ironclad-five",
+      "team_name": "Ironclad Five",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "meridian",
+      "arena_name": "Meridian",
+      "sniper_name": "Soren",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Long Entry",
+      "def_op_rate": 0.49,
+      "def_op_ci95": [
+        0.361,
+        0.639
+      ],
+      "atk_op_rate": 0.18,
+      "hero_drop_rate": 0.19,
+      "league_prior": 0.34,
+      "sample_n": 46,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.474,
+      "dry_fb_n": 19,
+      "dry_fb_ci95": [
+        0.273,
+        0.683
+      ],
+      "occ_fb_rate": 0.125,
+      "occ_fb_n": 16,
+      "occ_fb_ci95": [
+        0.035,
+        0.36
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.71,
+      "repeek_rate": 0.23,
+      "anchor": {
+        "x": -2365.0,
+        "y": 1430.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -2440.2,
+          "oy": 1432.6,
+          "tx": -2557.0,
+          "ty": -671.9,
+          "weight": 2.25,
+          "t_sec": 14.3
+        },
+        {
+          "id": 2,
+          "ox": -2496.0,
+          "oy": 1543.4,
+          "tx": -2304.3,
+          "ty": -692.2,
+          "weight": 1.97,
+          "t_sec": 8.5
+        },
+        {
+          "id": 3,
+          "ox": -2338.9,
+          "oy": 1371.5,
+          "tx": -2296.4,
+          "ty": -438.9,
+          "weight": 1.23,
+          "t_sec": 7.5
+        },
+        {
+          "id": 4,
+          "ox": -2442.4,
+          "oy": 1488.7,
+          "tx": -2206.6,
+          "ty": -648.5,
+          "weight": 1.32,
+          "t_sec": 11.4
+        },
+        {
+          "id": 5,
+          "ox": -2296.8,
+          "oy": 1451.8,
+          "tx": -2612.7,
+          "ty": -681.1,
+          "weight": 1.77,
+          "t_sec": 8.3
+        },
+        {
+          "id": 6,
+          "ox": -2523.1,
+          "oy": 1525.4,
+          "tx": -2578.2,
+          "ty": -744.3,
+          "weight": 1.7,
+          "t_sec": 12.0
+        },
+        {
+          "id": 7,
+          "ox": -2398.9,
+          "oy": 1512.6,
+          "tx": -2214.3,
+          "ty": -456.2,
+          "weight": 2.14,
+          "t_sec": 12.2
+        },
+        {
+          "id": 8,
+          "ox": -2228.7,
+          "oy": 1547.5,
+          "tx": -2584.9,
+          "ty": -573.9,
+          "weight": 2.13,
+          "t_sec": 12.5
+        },
+        {
+          "id": 9,
+          "ox": -2424.4,
+          "oy": 1468.1,
+          "tx": -2409.0,
+          "ty": -443.3,
+          "weight": 1.85,
+          "t_sec": 9.9
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Long Entry",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2740.0,
+            "y": -1020.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2300.0,
+            "y": -860.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0244,
+            "y": 0.8597,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2600.0,
+            "y": -740.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.1055,
+            "y": 0.9743,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "ironclad-five__bastion",
+      "team_id": "ironclad-five",
+      "team_name": "Ironclad Five",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "bastion",
+      "arena_name": "Bastion",
+      "sniper_name": "Soren",
+      "sniper_agent": "Jett",
+      "primary_choke": "B Garage Mouth",
+      "def_op_rate": 0.49,
+      "def_op_ci95": [
+        0.361,
+        0.639
+      ],
+      "atk_op_rate": 0.18,
+      "hero_drop_rate": 0.19,
+      "league_prior": 0.34,
+      "sample_n": 46,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.421,
+      "dry_fb_n": 19,
+      "dry_fb_ci95": [
+        0.231,
+        0.637
+      ],
+      "occ_fb_rate": 0.125,
+      "occ_fb_n": 16,
+      "occ_fb_ci95": [
+        0.035,
+        0.36
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.71,
+      "repeek_rate": 0.23,
+      "anchor": {
+        "x": 1904.5,
+        "y": 1370.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2033.4,
+          "oy": 1455.4,
+          "tx": 1871.3,
+          "ty": -650.0,
+          "weight": 2.06,
+          "t_sec": 12.9
+        },
+        {
+          "id": 2,
+          "ox": 1862.4,
+          "oy": 1378.3,
+          "tx": 1738.7,
+          "ty": -717.0,
+          "weight": 2.3,
+          "t_sec": 11.0
+        },
+        {
+          "id": 3,
+          "ox": 1760.2,
+          "oy": 1352.0,
+          "tx": 2007.4,
+          "ty": -603.8,
+          "weight": 2.31,
+          "t_sec": 12.5
+        },
+        {
+          "id": 4,
+          "ox": 2026.7,
+          "oy": 1497.7,
+          "tx": 1742.9,
+          "ty": -843.8,
+          "weight": 1.54,
+          "t_sec": 12.4
+        },
+        {
+          "id": 5,
+          "ox": 1912.3,
+          "oy": 1501.6,
+          "tx": 1877.2,
+          "ty": -818.6,
+          "weight": 2.28,
+          "t_sec": 8.4
+        },
+        {
+          "id": 6,
+          "ox": 1892.4,
+          "oy": 1321.1,
+          "tx": 2102.5,
+          "ty": -513.6,
+          "weight": 2.04,
+          "t_sec": 7.5
+        },
+        {
+          "id": 7,
+          "ox": 2041.8,
+          "oy": 1253.0,
+          "tx": 1843.7,
+          "ty": -818.1,
+          "weight": 1.67,
+          "t_sec": 14.5
+        },
+        {
+          "id": 8,
+          "ox": 2056.8,
+          "oy": 1490.8,
+          "tx": 1966.3,
+          "ty": -565.4,
+          "weight": 2.13,
+          "t_sec": 5.6
+        },
+        {
+          "id": 9,
+          "ox": 1758.6,
+          "oy": 1320.4,
+          "tx": 1788.2,
+          "ty": -467.9,
+          "weight": 1.79,
+          "t_sec": 4.2
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> B Garage Mouth",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1590.0,
+            "y": -1080.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2030.0,
+            "y": -920.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0471,
+            "y": 0.8587,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 1730.0,
+            "y": -800.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0786,
+            "y": 0.9768,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "ironclad-five__spire",
+      "team_id": "ironclad-five",
+      "team_name": "Ironclad Five",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "spire",
+      "arena_name": "Spire",
+      "sniper_name": "Soren",
+      "sniper_agent": "Jett",
+      "primary_choke": "C Mound Arch",
+      "def_op_rate": 0.49,
+      "def_op_ci95": [
+        0.361,
+        0.639
+      ],
+      "atk_op_rate": 0.18,
+      "hero_drop_rate": 0.19,
+      "league_prior": 0.34,
+      "sample_n": 46,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.474,
+      "dry_fb_n": 19,
+      "dry_fb_ci95": [
+        0.273,
+        0.683
+      ],
+      "occ_fb_rate": 0.062,
+      "occ_fb_n": 16,
+      "occ_fb_ci95": [
+        0.011,
+        0.283
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.71,
+      "repeek_rate": 0.23,
+      "anchor": {
+        "x": 2364.5,
+        "y": 1450.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2215.9,
+          "oy": 1323.5,
+          "tx": 2590.3,
+          "ty": -593.1,
+          "weight": 1.48,
+          "t_sec": 12.7
+        },
+        {
+          "id": 2,
+          "ox": 2424.7,
+          "oy": 1443.8,
+          "tx": 2403.2,
+          "ty": -610.6,
+          "weight": 2.17,
+          "t_sec": 9.3
+        },
+        {
+          "id": 3,
+          "ox": 2486.2,
+          "oy": 1473.7,
+          "tx": 2248.8,
+          "ty": -724.3,
+          "weight": 1.56,
+          "t_sec": 7.7
+        },
+        {
+          "id": 4,
+          "ox": 2468.3,
+          "oy": 1340.9,
+          "tx": 2399.5,
+          "ty": -412.1,
+          "weight": 1.66,
+          "t_sec": 4.8
+        },
+        {
+          "id": 5,
+          "ox": 2347.6,
+          "oy": 1536.2,
+          "tx": 2498.5,
+          "ty": -411.3,
+          "weight": 1.69,
+          "t_sec": 8.7
+        },
+        {
+          "id": 6,
+          "ox": 2454.7,
+          "oy": 1370.9,
+          "tx": 2155.6,
+          "ty": -673.9,
+          "weight": 1.7,
+          "t_sec": 14.3
+        },
+        {
+          "id": 7,
+          "ox": 2441.7,
+          "oy": 1503.3,
+          "tx": 2593.6,
+          "ty": -581.0,
+          "weight": 2.01,
+          "t_sec": 9.0
+        },
+        {
+          "id": 8,
+          "ox": 2230.9,
+          "oy": 1388.2,
+          "tx": 2338.2,
+          "ty": -515.6,
+          "weight": 1.74,
+          "t_sec": 4.8
+        },
+        {
+          "id": 9,
+          "ox": 2476.2,
+          "oy": 1506.9,
+          "tx": 2185.2,
+          "ty": -381.1,
+          "weight": 1.77,
+          "t_sec": 5.1
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> C Mound Arch",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2050.0,
+            "y": -1000.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2490.0,
+            "y": -840.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0471,
+            "y": 0.8587,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2190.0,
+            "y": -720.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0786,
+            "y": 0.9768,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "azure-nine__foundry",
+      "team_id": "azure-nine",
+      "team_name": "Azure Nine (Self-Scout)",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "foundry",
+      "arena_name": "Foundry",
+      "sniper_name": "Oxygene",
+      "sniper_agent": "Jett",
+      "primary_choke": "Mid Arch Mouth",
+      "def_op_rate": 0.51,
+      "def_op_ci95": [
+        0.393,
+        0.638
+      ],
+      "atk_op_rate": 0.26,
+      "hero_drop_rate": 0.22,
+      "league_prior": 0.34,
+      "sample_n": 60,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.48,
+      "dry_fb_n": 25,
+      "dry_fb_ci95": [
+        0.3,
+        0.665
+      ],
+      "occ_fb_rate": 0.095,
+      "occ_fb_n": 21,
+      "occ_fb_ci95": [
+        0.027,
+        0.289
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.58,
+      "repeek_rate": 0.31,
+      "anchor": {
+        "x": 965.0,
+        "y": 1010.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 853.4,
+          "oy": 918.4,
+          "tx": -15.9,
+          "ty": -1170.8,
+          "weight": 2.36,
+          "t_sec": 8.5
+        },
+        {
+          "id": 2,
+          "ox": 985.5,
+          "oy": 1069.7,
+          "tx": -77.0,
+          "ty": -1176.6,
+          "weight": 1.44,
+          "t_sec": 13.7
+        },
+        {
+          "id": 3,
+          "ox": 808.8,
+          "oy": 976.2,
+          "tx": -156.0,
+          "ty": -955.6,
+          "weight": 1.35,
+          "t_sec": 11.3
+        },
+        {
+          "id": 4,
+          "ox": 987.0,
+          "oy": 1111.4,
+          "tx": -189.3,
+          "ty": -914.7,
+          "weight": 1.6,
+          "t_sec": 9.0
+        },
+        {
+          "id": 5,
+          "ox": 841.0,
+          "oy": 888.4,
+          "tx": -205.1,
+          "ty": -1045.0,
+          "weight": 1.94,
+          "t_sec": 7.4
+        },
+        {
+          "id": 6,
+          "ox": 816.8,
+          "oy": 1104.0,
+          "tx": -113.3,
+          "ty": -1092.2,
+          "weight": 1.47,
+          "t_sec": 8.9
+        },
+        {
+          "id": 7,
+          "ox": 977.1,
+          "oy": 1015.0,
+          "tx": -135.3,
+          "ty": -984.5,
+          "weight": 1.89,
+          "t_sec": 8.4
+        },
+        {
+          "id": 8,
+          "ox": 1061.6,
+          "oy": 1079.4,
+          "tx": -30.2,
+          "ty": -867.2,
+          "weight": 1.9,
+          "t_sec": 14.2
+        },
+        {
+          "id": 9,
+          "ox": 810.0,
+          "oy": 1003.5,
+          "tx": -56.4,
+          "ty": -1039.9,
+          "weight": 2.1,
+          "t_sec": 7.6
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> Mid Arch Mouth",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -400.0,
+            "y": -1440.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 40.0,
+            "y": -1280.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": 0.3221,
+            "y": 0.7974,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -260.0,
+            "y": -1160.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.4818,
+            "y": 0.8534,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "azure-nine__meridian",
+      "team_id": "azure-nine",
+      "team_name": "Azure Nine (Self-Scout)",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "meridian",
+      "arena_name": "Meridian",
+      "sniper_name": "Oxygene",
+      "sniper_agent": "Jett",
+      "primary_choke": "C Long Cubby",
+      "def_op_rate": 0.51,
+      "def_op_ci95": [
+        0.393,
+        0.638
+      ],
+      "atk_op_rate": 0.26,
+      "hero_drop_rate": 0.22,
+      "league_prior": 0.34,
+      "sample_n": 60,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.44,
+      "dry_fb_n": 25,
+      "dry_fb_ci95": [
+        0.267,
+        0.629
+      ],
+      "occ_fb_rate": 0.143,
+      "occ_fb_n": 21,
+      "occ_fb_ci95": [
+        0.05,
+        0.346
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.58,
+      "repeek_rate": 0.31,
+      "anchor": {
+        "x": 2525.0,
+        "y": 1460.0
+      },
+      "escape_vector": {
+        "dx": -480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": 2515.0,
+          "oy": 1396.4,
+          "tx": 2629.8,
+          "ty": -420.6,
+          "weight": 2.14,
+          "t_sec": 5.6
+        },
+        {
+          "id": 2,
+          "ox": 2498.8,
+          "oy": 1420.8,
+          "tx": 2703.2,
+          "ty": -437.8,
+          "weight": 1.4,
+          "t_sec": 9.5
+        },
+        {
+          "id": 3,
+          "ox": 2669.6,
+          "oy": 1557.8,
+          "tx": 2593.4,
+          "ty": -475.4,
+          "weight": 1.79,
+          "t_sec": 4.8
+        },
+        {
+          "id": 4,
+          "ox": 2618.3,
+          "oy": 1390.7,
+          "tx": 2743.6,
+          "ty": -640.2,
+          "weight": 1.4,
+          "t_sec": 4.8
+        },
+        {
+          "id": 5,
+          "ox": 2402.3,
+          "oy": 1535.8,
+          "tx": 2388.3,
+          "ty": -391.9,
+          "weight": 1.93,
+          "t_sec": 6.8
+        },
+        {
+          "id": 6,
+          "ox": 2591.1,
+          "oy": 1467.9,
+          "tx": 2565.5,
+          "ty": -605.9,
+          "weight": 1.3,
+          "t_sec": 10.3
+        },
+        {
+          "id": 7,
+          "ox": 2585.5,
+          "oy": 1354.2,
+          "tx": 2384.4,
+          "ty": -670.6,
+          "weight": 1.63,
+          "t_sec": 6.8
+        },
+        {
+          "id": 8,
+          "ox": 2427.8,
+          "oy": 1540.9,
+          "tx": 2621.3,
+          "ty": -642.8,
+          "weight": 2.35,
+          "t_sec": 13.6
+        },
+        {
+          "id": 9,
+          "ox": 2608.5,
+          "oy": 1406.2,
+          "tx": 2740.1,
+          "ty": -555.2,
+          "weight": 1.37,
+          "t_sec": 7.7
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> C Long Cubby",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2260.0,
+            "y": -990.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2700.0,
+            "y": -830.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0655,
+            "y": 0.8575,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": 2400.0,
+            "y": -710.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0564,
+            "y": 0.9784,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "azure-nine__bastion",
+      "team_id": "azure-nine",
+      "team_name": "Azure Nine (Self-Scout)",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "bastion",
+      "arena_name": "Bastion",
+      "sniper_name": "Oxygene",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Ramp Neck",
+      "def_op_rate": 0.51,
+      "def_op_ci95": [
+        0.393,
+        0.638
+      ],
+      "atk_op_rate": 0.26,
+      "hero_drop_rate": 0.22,
+      "league_prior": 0.34,
+      "sample_n": 60,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.52,
+      "dry_fb_n": 25,
+      "dry_fb_ci95": [
+        0.335,
+        0.7
+      ],
+      "occ_fb_rate": 0.095,
+      "occ_fb_n": 21,
+      "occ_fb_ci95": [
+        0.027,
+        0.289
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.58,
+      "repeek_rate": 0.31,
+      "anchor": {
+        "x": -1915.5,
+        "y": 1390.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -1999.2,
+          "oy": 1458.8,
+          "tx": -2027.9,
+          "ty": -562.9,
+          "weight": 1.54,
+          "t_sec": 7.1
+        },
+        {
+          "id": 2,
+          "ox": -1770.9,
+          "oy": 1294.9,
+          "tx": -1913.9,
+          "ty": -708.1,
+          "weight": 1.55,
+          "t_sec": 12.3
+        },
+        {
+          "id": 3,
+          "ox": -2004.8,
+          "oy": 1430.5,
+          "tx": -1829.9,
+          "ty": -789.6,
+          "weight": 1.64,
+          "t_sec": 6.0
+        },
+        {
+          "id": 4,
+          "ox": -1910.9,
+          "oy": 1523.0,
+          "tx": -1941.2,
+          "ty": -701.0,
+          "weight": 1.31,
+          "t_sec": 13.2
+        },
+        {
+          "id": 5,
+          "ox": -1881.9,
+          "oy": 1345.8,
+          "tx": -1799.1,
+          "ty": -780.2,
+          "weight": 1.67,
+          "t_sec": 11.8
+        },
+        {
+          "id": 6,
+          "ox": -1994.9,
+          "oy": 1514.4,
+          "tx": -2101.6,
+          "ty": -601.7,
+          "weight": 1.62,
+          "t_sec": 5.9
+        },
+        {
+          "id": 7,
+          "ox": -1772.7,
+          "oy": 1381.4,
+          "tx": -1990.9,
+          "ty": -478.6,
+          "weight": 2.19,
+          "t_sec": 11.6
+        },
+        {
+          "id": 8,
+          "ox": -1785.1,
+          "oy": 1367.1,
+          "tx": -1672.8,
+          "ty": -718.5,
+          "weight": 1.29,
+          "t_sec": 4.5
+        },
+        {
+          "id": 9,
+          "ox": -2038.2,
+          "oy": 1427.7,
+          "tx": -2145.7,
+          "ty": -510.6,
+          "weight": 1.65,
+          "t_sec": 14.3
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Ramp Neck",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2230.0,
+            "y": -1060.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -1790.0,
+            "y": -900.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0471,
+            "y": 0.8587,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2090.0,
+            "y": -780.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0786,
+            "y": 0.9768,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    },
+    {
+      "key": "azure-nine__spire",
+      "team_id": "azure-nine",
+      "team_name": "Azure Nine (Self-Scout)",
+      "league": "Americas Synthetic Tour",
+      "arena_id": "spire",
+      "arena_name": "Spire",
+      "sniper_name": "Oxygene",
+      "sniper_agent": "Jett",
+      "primary_choke": "A Rubble Entry",
+      "def_op_rate": 0.51,
+      "def_op_ci95": [
+        0.393,
+        0.638
+      ],
+      "atk_op_rate": 0.26,
+      "hero_drop_rate": 0.22,
+      "league_prior": 0.34,
+      "sample_n": 60,
+      "evidence_status": "Verified on Held-Out",
+      "dry_fb_rate": 0.44,
+      "dry_fb_n": 25,
+      "dry_fb_ci95": [
+        0.267,
+        0.629
+      ],
+      "occ_fb_rate": 0.095,
+      "occ_fb_n": 21,
+      "occ_fb_ci95": [
+        0.027,
+        0.289
+      ],
+      "escape_ability": "tail-wind",
+      "median_escape_sec": 0.58,
+      "repeek_rate": 0.31,
+      "anchor": {
+        "x": -2271.0,
+        "y": 1470.0
+      },
+      "escape_vector": {
+        "dx": 480.0,
+        "dy": 340.0
+      },
+      "rays": [
+        {
+          "id": 1,
+          "ox": -2385.9,
+          "oy": 1370.7,
+          "tx": -2109.3,
+          "ty": -369.3,
+          "weight": 1.95,
+          "t_sec": 7.3
+        },
+        {
+          "id": 2,
+          "ox": -2402.9,
+          "oy": 1601.7,
+          "tx": -2419.1,
+          "ty": -432.3,
+          "weight": 1.72,
+          "t_sec": 11.1
+        },
+        {
+          "id": 3,
+          "ox": -2130.7,
+          "oy": 1547.5,
+          "tx": -2474.6,
+          "ty": -684.4,
+          "weight": 1.46,
+          "t_sec": 12.6
+        },
+        {
+          "id": 4,
+          "ox": -2246.9,
+          "oy": 1451.1,
+          "tx": -2341.3,
+          "ty": -637.8,
+          "weight": 1.59,
+          "t_sec": 8.0
+        },
+        {
+          "id": 5,
+          "ox": -2383.1,
+          "oy": 1355.1,
+          "tx": -2289.7,
+          "ty": -569.5,
+          "weight": 1.34,
+          "t_sec": 13.7
+        },
+        {
+          "id": 6,
+          "ox": -2374.0,
+          "oy": 1593.0,
+          "tx": -2444.3,
+          "ty": -398.6,
+          "weight": 1.59,
+          "t_sec": 13.2
+        },
+        {
+          "id": 7,
+          "ox": -2184.4,
+          "oy": 1414.8,
+          "tx": -2100.8,
+          "ty": -554.0,
+          "weight": 1.35,
+          "t_sec": 14.0
+        },
+        {
+          "id": 8,
+          "ox": -2402.2,
+          "oy": 1354.3,
+          "tx": -2027.9,
+          "ty": -675.9,
+          "weight": 1.59,
+          "t_sec": 5.7
+        },
+        {
+          "id": 9,
+          "ox": -2398.1,
+          "oy": 1395.4,
+          "tx": -2454.7,
+          "ty": -531.5,
+          "weight": 2.05,
+          "t_sec": 14.4
+        }
+      ],
+      "ballistic_samples": [
+        {
+          "id": "smoke-choke",
+          "label": "Omen Dark Cover -> A Rubble Entry",
+          "ability": "dark-cover",
+          "mechanic": 2,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2580.0,
+            "y": -980.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.239,
+            "y": 0.971,
+            "z": 0.04
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 0.0,
+          "max_range": 3000.0,
+          "radius_cm": 415.0
+        },
+        {
+          "id": "molly-anchor",
+          "label": "Brimstone Incendiary Arc -> Sniper Anchor",
+          "ability": "incendiary",
+          "mechanic": 0,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2140.0,
+            "y": -820.0,
+            "z": 305.0
+          },
+          "view": {
+            "x": -0.0491,
+            "y": 0.8586,
+            "z": 0.51
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 210.0,
+            "z": 0.0
+          },
+          "launch_speed": 2180.0,
+          "max_range": 3800.0,
+          "radius_cm": 390.0
+        },
+        {
+          "id": "recon-flush",
+          "label": "Sova Recon Bolt -> High Elevation Flush",
+          "ability": "recon-bolt",
+          "mechanic": 1,
+          "quality": "ok",
+          "hz": 5,
+          "pos": {
+            "x": -2440.0,
+            "y": -700.0,
+            "z": 300.0
+          },
+          "view": {
+            "x": 0.0761,
+            "y": 0.977,
+            "z": 0.14
+          },
+          "vel": {
+            "x": 0.0,
+            "y": 0.0,
+            "z": 0.0
+          },
+          "launch_speed": 3400.0,
+          "max_range": 2400.0,
+          "radius_cm": 920.0
+        }
+      ]
+    }
+  ],
+  "calibration_summary": {
+    "source_label": "Held-Out Forward-in-Time VCT & GC Split (817 Series, 21,446 Test Rounds)",
+    "brier_sightline": 0.0771,
+    "brier_naive_4700": 0.0914,
+    "auc_sightline": 0.9168,
+    "auc_naive_4700": 0.8403,
+    "ece": 0.0239,
+    "bins": [
+      {
+        "bin_low": 0.0,
+        "bin_high": 0.125,
+        "predicted": 0.0281,
+        "observed": 0.0411,
+        "count": 15249
+      },
+      {
+        "bin_low": 0.125,
+        "bin_high": 0.25,
+        "predicted": 0.1825,
+        "observed": 0.2604,
+        "count": 1732
+      },
+      {
+        "bin_low": 0.25,
+        "bin_high": 0.375,
+        "predicted": 0.3143,
+        "observed": 0.3957,
+        "count": 1155
+      },
+      {
+        "bin_low": 0.375,
+        "bin_high": 0.5,
+        "predicted": 0.4308,
+        "observed": 0.4779,
+        "count": 906
+      },
+      {
+        "bin_low": 0.5,
+        "bin_high": 0.625,
+        "predicted": 0.5573,
+        "observed": 0.5246,
+        "count": 467
+      },
+      {
+        "bin_low": 0.625,
+        "bin_high": 0.75,
+        "predicted": 0.6705,
+        "observed": 0.6,
+        "count": 220
+      },
+      {
+        "bin_low": 0.75,
+        "bin_high": 0.875,
+        "predicted": 0.8132,
+        "observed": 0.8406,
+        "count": 69
+      },
+      {
+        "bin_low": 0.875,
+        "bin_high": 1.0,
+        "predicted": 0.9821,
+        "observed": 0.9751,
+        "count": 1648
+      }
+    ]
+  },
+  "sample_grid_jsonl": "{\"id\": \"env-001\", \"occurredAt\": \"2026-03-14T19:00:00.000Z\", \"seriesId\": \"990001\", \"sequenceNumber\": 1, \"events\": [{\"id\": \"ev-start\", \"type\": \"series-started-game\", \"actor\": {\"type\": \"series\", \"id\": \"990001\"}, \"action\": \"started\", \"target\": {\"type\": \"game\", \"id\": \"g-foundry-1\"}, \"includesFullState\": true, \"seriesState\": {\"games\": [{\"id\": \"g-foundry-1\", \"map\": {\"name\": \"foundry\", \"bounds\": {\"min\": {\"x\": -3200, \"y\": -2800}, \"max\": {\"x\": 3200, \"y\": 2800}}}, \"teams\": [{\"id\": \"t-c9\", \"name\": \"Azure Nine\", \"side\": \"attacker\", \"players\": [{\"id\": \"p-a1\", \"name\": \"Oxygene\", \"character\": {\"name\": \"jett\"}, \"money\": 4800, \"loadoutValue\": 3900, \"position\": {\"x\": -2120, \"y\": -1450}, \"inventory\": {\"items\": [{\"id\": \"vandal\"}]}}, {\"id\": \"p-a2\", \"name\": \"Mitch\", \"character\": {\"name\": \"omen\"}, \"money\": 4100, \"loadoutValue\": 3600, \"position\": {\"x\": -1820, \"y\": -1500}, \"inventory\": {\"items\": [{\"id\": \"phantom\"}]}}]}, {\"id\": \"t-opp\", \"name\": \"Vanguard Apex\", \"side\": \"defender\", \"players\": [{\"id\": \"p-d1\", \"name\": \"Vexil\", \"character\": {\"name\": \"jett\"}, \"money\": 2350, \"loadoutValue\": 1200, \"position\": {\"x\": -1810, \"y\": 1480}, \"inventory\": {\"items\": [{\"id\": \"classic\"}]}}, {\"id\": \"p-d2\", \"name\": \"Dante\", \"character\": {\"name\": \"cypher\"}, \"money\": 6400, \"loadoutValue\": 2900, \"position\": {\"x\": -1700, \"y\": 1410}, \"inventory\": {\"items\": [{\"id\": \"vandal\"}]}}]}]}]}}]}\n{\"id\": \"env-002\", \"occurredAt\": \"2026-03-14T19:00:02.000Z\", \"seriesId\": \"990001\", \"sequenceNumber\": 2, \"events\": [{\"id\": \"ev-fs\", \"type\": \"round-started-freezetime\", \"includesFullState\": true, \"seriesState\": {\"games\": [{\"id\": \"g-foundry-1\", \"teams\": [{\"id\": \"t-c9\", \"name\": \"Azure Nine\", \"side\": \"attacker\", \"players\": [{\"id\": \"p-a1\", \"name\": \"Oxygene\", \"money\": 4800, \"loadoutValue\": 900, \"inventory\": {\"items\": [{\"id\": \"classic\"}]}}, {\"id\": \"p-a2\", \"name\": \"Mitch\", \"money\": 4100, \"loadoutValue\": 900, \"inventory\": {\"items\": [{\"id\": \"classic\"}]}}]}, {\"id\": \"t-opp\", \"name\": \"Vanguard Apex\", \"side\": \"defender\", \"players\": [{\"id\": \"p-d1\", \"name\": \"Vexil\", \"money\": 2350, \"loadoutValue\": 800, \"inventory\": {\"items\": [{\"id\": \"classic\"}]}}, {\"id\": \"p-d2\", \"name\": \"Dante\", \"money\": 6400, \"loadoutValue\": 800, \"inventory\": {\"items\": [{\"id\": \"classic\"}]}}]}]}]}}]}\n{\"id\": \"env-003\", \"occurredAt\": \"2026-03-14T19:00:12.000Z\", \"seriesId\": \"990001\", \"sequenceNumber\": 3, \"events\": [{\"id\": \"ev-drop\", \"type\": \"player-dropped-item\", \"actor\": {\"type\": \"player\", \"id\": \"p-d2\"}, \"target\": {\"type\": \"item\", \"id\": \"operator\"}}, {\"id\": \"ev-pick\", \"type\": \"player-pickedUp-item\", \"actor\": {\"type\": \"player\", \"id\": \"p-d1\"}, \"target\": {\"type\": \"item\", \"id\": \"operator\"}}]}\n{\"id\": \"env-004\", \"occurredAt\": \"2026-03-14T19:00:20.000Z\", \"seriesId\": \"990001\", \"sequenceNumber\": 4, \"events\": [{\"id\": \"ev-fe\", \"type\": \"round-ended-freezetime\", \"includesFullState\": true, \"seriesState\": {\"games\": [{\"id\": \"g-foundry-1\", \"teams\": [{\"id\": \"t-c9\", \"name\": \"Azure Nine\", \"side\": \"attacker\", \"players\": [{\"id\": \"p-a1\", \"name\": \"Oxygene\", \"money\": 900, \"loadoutValue\": 3900, \"position\": {\"x\": -1920, \"y\": -920}, \"inventory\": {\"items\": [{\"id\": \"vandal\"}]}}, {\"id\": \"p-a2\", \"name\": \"Mitch\", \"money\": 600, \"loadoutValue\": 3500, \"position\": {\"x\": -1680, \"y\": -980}, \"inventory\": {\"items\": [{\"id\": \"phantom\"}]}}]}, {\"id\": \"t-opp\", \"name\": \"Vanguard Apex\", \"side\": \"defender\", \"players\": [{\"id\": \"p-d1\", \"name\": \"Vexil\", \"money\": 1350, \"loadoutValue\": 5700, \"position\": {\"x\": -1860, \"y\": 1460}, \"inventory\": {\"items\": [{\"id\": \"operator\"}]}}, {\"id\": \"p-d2\", \"name\": \"Dante\", \"money\": 700, \"loadoutValue\": 1400, \"position\": {\"x\": 1620, \"y\": 1150}, \"inventory\": {\"items\": [{\"id\": \"sheriff\"}]}}]}]}]}}]}\n{\"id\": \"env-005\", \"occurredAt\": \"2026-03-14T19:00:26.800Z\", \"seriesId\": \"990001\", \"sequenceNumber\": 5, \"events\": [{\"id\": \"ev-kill1\", \"type\": \"player-killed-player\", \"actor\": {\"type\": \"player\", \"id\": \"p-d1\", \"stateDelta\": {\"round\": {\"weaponKills\": {\"operator\": 1}}}, \"state\": {\"game\": {\"position\": {\"x\": -1830, \"y\": 1490}}}}, \"target\": {\"type\": \"player\", \"id\": \"p-a1\", \"state\": {\"game\": {\"position\": {\"x\": -1890, \"y\": -480}}}}}, {\"id\": \"ev-dash\", \"type\": \"player-used-ability\", \"actor\": {\"type\": \"player\", \"id\": \"p-d1\", \"state\": {\"game\": {\"position\": {\"x\": -1830, \"y\": 1490}}}}, \"target\": {\"type\": \"ability\", \"id\": \"tail-wind\"}}]}\n{\"id\": \"env-006\", \"occurredAt\": \"2026-03-14T19:00:34.000Z\", \"seriesId\": \"990001\", \"sequenceNumber\": 6, \"events\": [{\"id\": \"ev-win\", \"type\": \"team-won-round\", \"actor\": {\"type\": \"team\", \"id\": \"t-opp\"}}, {\"id\": \"ev-end\", \"type\": \"game-ended-round\"}]}"
+}
