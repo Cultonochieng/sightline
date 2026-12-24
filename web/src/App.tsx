@@ -208,7 +208,7 @@ export const App: React.FC = () => {
             <div className="brand-sub">VALORANT Operator Profiler &amp; 3D Utility Counter-Clear Engine</div>
           </div>
           <span className="pill pill-sky mono">Wasm {(kernel.byteLength / 1024).toFixed(0)} KB</span>
-          <span className="pill">Zero AI · Pure Rust &amp; Math</span>
+          <span className="pill">No generative AI at runtime</span>
         </div>
 
         <div className="selector-row">

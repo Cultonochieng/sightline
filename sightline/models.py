@@ -10,9 +10,7 @@ from typing import Any, Union
 import numpy as np
 
 from sightline.ballistics import (
-    MIN_SMOKE_CHORD_CM,
     evaluate_floor_mesh_cv_rmse,
-    segment_circle_chord,
     wilson_ci_95,
 )
 from sightline.model import RoundRecord, Vec3
@@ -161,27 +159,45 @@ def compute_calibration_bins(
 def extract_team_round_samples(rounds: list[RoundRecord]) -> list[TeamRoundSample]:
     """Convert RoundRecords into pre-barrier Freeze-Time team-side forecasting rows."""
     samples: list[TeamRoundSample] = []
+    prior_operator_rounds: dict[tuple[str, str, str], int] = defaultdict(int)
+    sniper_agents = {"jett", "chamber", "yoru", "waylay", "neon", "raze", "iso"}
     for r in rounds:
-        if r.round_number in (1, 13):
-            continue
         by_team: dict[str, list[Any]] = defaultdict(list)
         for p in r.players:
             by_team[p.team_id].append(p)
         for tid, plist in by_team.items():
-            if not plist:
+            if not plist or r.round_number in (1, 13):
                 continue
-            # Identify primary sniper candidate by Operator/Outlaw wield or sniper-agent + highest economy
-            sniper_agents = {"jett", "chamber", "yoru", "waylay", "neon", "raze", "iso"}
-            wielders = [p for p in plist if p.has_operator or p.retained_op]
-            if wielders:
-                primary = wielders[0]
+            # Select from freeze-time state and earlier rounds only, never the current buy outcome.
+            retained = [p for p in plist if p.retained_op]
+            if retained:
+                primary = max(
+                    retained,
+                    key=lambda p: (
+                        prior_operator_rounds[(r.series_id, tid, p.player_id)],
+                        1 if p.agent in sniper_agents else 0,
+                        p.pre_money,
+                        p.player_id,
+                    ),
+                )
             else:
-                ranked = sorted(
+                history_ranked = sorted(
                     plist,
-                    key=lambda p: (1 if p.agent in sniper_agents else 0, p.pre_money),
+                    key=lambda p: (
+                        prior_operator_rounds[(r.series_id, tid, p.player_id)],
+                        1 if p.agent in sniper_agents else 0,
+                        p.pre_money,
+                        p.player_id,
+                    ),
                     reverse=True,
                 )
-                primary = ranked[0]
+                if prior_operator_rounds[(r.series_id, tid, history_ranked[0].player_id)] > 0:
+                    primary = history_ranked[0]
+                else:
+                    primary = max(
+                        plist,
+                        key=lambda p: (1 if p.agent in sniper_agents else 0, p.pre_money, p.player_id),
+                    )
             others = [p for p in plist if p.player_id != primary.player_id]
             max_tm_money = max((p.pre_money for p in others), default=0.0)
             total_money = sum(p.pre_money for p in plist)
@@ -208,6 +224,9 @@ def extract_team_round_samples(rounds: list[RoundRecord]) -> list[TeamRoundSampl
                     was_hero_drop=hero_drop,
                 )
             )
+        for p in r.players:
+            if p.has_operator:
+                prior_operator_rounds[(r.series_id, p.team_id, p.player_id)] += 1
     return samples
 
 
@@ -320,7 +339,13 @@ def run_full_validation(rounds: list[RoundRecord]) -> dict[str, Any]:
     hero_drop_rows = [(s, float(p)) for s, p in zip(test, p_test) if s.was_hero_drop == 1]
     hero_drop_total = len(hero_drop_rows)
     hero_drop_flagged = sum(1 for _, p in hero_drop_rows if p >= 0.15)
-    hero_drop_naive_flagged = sum(1 for s, _ in hero_drop_rows if s.sniper_credits >= 4700.0)
+    hero_drop_naive_primary_flagged = sum(
+        1 for s, _ in hero_drop_rows if s.sniper_credits >= 4700.0 or s.retained_op
+    )
+    hero_drop_naive_team_flagged = sum(
+        1 for s, _ in hero_drop_rows if s.max_teammate_credits >= 4700.0 or s.retained_op
+    )
+    model_flagged_total = sum(1 for p in p_test if p >= 0.15)
 
     # Operator lane First-Blood Hazard: Dry Peek vs Counter-Cleared (Utility Occluded)
     dry_fb_hits = 0
@@ -361,41 +386,18 @@ def run_full_validation(rounds: list[RoundRecord]) -> dict[str, Any]:
             post_shot_escapes_total += 1
             escape_dts.append(dt_esc)
 
-        # Evaluate whether opposing team placed smoke/flash/recon into the sniper's early anchor zone
-        # before the first engagement or within opening 18s.
-        first_contact_t = r.kills[0].t_sec if r.kills else 18.0
-        cutoff_t = min(22.0, first_contact_t + 0.5)
+        # Classify utility by its landing point around the starting position, before first contact.
+        first_contact_t = min((k.t_sec for k in r.kills), default=18.0)
         for op_p in op_players:
             enemy_casts = [
                 c
                 for c in r.casts
-                if c.team_id != op_p.team_id and c.t_sec <= cutoff_t and c.mechanic in (1, 2)
+                if c.team_id != op_p.team_id and c.t_sec < first_contact_t and c.mechanic in (1, 2)
             ]
-            # Check if any enemy smoke/flash/recon landed near the sniper's sightline or within 1200cm
-            occluded = False
-            if op_fb_kill is not None and op_fb_kill.killer_id == op_p.player_id:
-                for c in enemy_casts:
-                    if c.mechanic == 2:
-                        chord, _ = segment_circle_chord(
-                            op_fb_kill.killer_x,
-                            op_fb_kill.killer_y,
-                            op_fb_kill.victim_x,
-                            op_fb_kill.victim_y,
-                            c.land_x,
-                            c.land_y,
-                            415.0,
-                        )
-                        if chord >= MIN_SMOKE_CHORD_CM:
-                            occluded = True
-                            break
-                    elif math.hypot(c.land_x - op_fb_kill.killer_x, c.land_y - op_fb_kill.killer_y) <= 1250.0:
-                        occluded = True
-                        break
-            else:
-                for c in enemy_casts:
-                    if math.hypot(c.land_x - op_p.start_x, c.land_y - op_p.start_y) <= 2200.0:
-                        occluded = True
-                        break
+            occluded = any(
+                math.hypot(c.land_x - op_p.start_x, c.land_y - op_p.start_y) <= 1200.0
+                for c in enemy_casts
+            )
 
             got_fb = 1 if (op_fb_kill is not None and op_fb_kill.killer_team_id in op_team_ids) else 0
             if occluded:
@@ -426,12 +428,17 @@ def run_full_validation(rounds: list[RoundRecord]) -> dict[str, Any]:
     # Aggregate team profiles (strictly rates, counts, and Wilson 95% CIs; no raw data)
     team_agg: dict[str, dict[str, Any]] = {}
     by_team_samples: dict[str, list[TeamRoundSample]] = defaultdict(list)
+    team_names: dict[str, tuple[str, str]] = {}
     for s in samples:
-        by_team_samples[s.team_name].append(s)
+        by_team_samples[s.team_id].append(s)
+        current = team_names.get(s.team_id)
+        if current is None or s.scheduled_start > current[0]:
+            team_names[s.team_id] = (s.scheduled_start, s.team_name)
 
-    for tname, trows in by_team_samples.items():
+    for tid, trows in by_team_samples.items():
         if len(trows) < 20:
             continue
+        tname = team_names[tid][1]
         def_rows = [s for s in trows if s.side == "defender"]
         atk_rows = [s for s in trows if s.side == "attacker"]
         def_ops = sum(s.had_operator for s in def_rows)
@@ -439,7 +446,8 @@ def run_full_validation(rounds: list[RoundRecord]) -> dict[str, Any]:
         drops = sum(s.was_hero_drop for s in trows)
         outlaws = sum(s.had_outlaw for s in trows)
         d_ci = wilson_ci_95(def_ops, len(def_rows))
-        team_agg[tname] = {
+        team_agg[tid] = {
+            "team": tname,
             "rounds": len(trows),
             "defender_rounds": len(def_rows),
             "defender_op_count": def_ops,
@@ -452,9 +460,9 @@ def run_full_validation(rounds: list[RoundRecord]) -> dict[str, Any]:
 
     top_teams = sorted(
         (
-            {"team": k, **v}
-            for k, v in team_agg.items()
-            if "cloud9" in k.lower() or v["rounds"] >= 180
+            {"team_id": tid, **v}
+            for tid, v in team_agg.items()
+            if "cloud9" in v["team"].lower() or v["rounds"] >= 180
         ),
         key=lambda item: ("cloud9" not in item["team"].lower(), -item["defender_op_rate"]),
     )[:20]
@@ -485,7 +493,17 @@ def run_full_validation(rounds: list[RoundRecord]) -> dict[str, Any]:
             "calibration_bins": cal_bins,
             "hero_drops_in_test": hero_drop_total,
             "hero_drops_flagged_model": hero_drop_flagged,
-            "hero_drops_flagged_naive": hero_drop_naive_flagged,
+            "hero_drop_recall_model": round(hero_drop_flagged / hero_drop_total, 4) if hero_drop_total else 0.0,
+            "hero_drops_flagged_naive_primary": hero_drop_naive_primary_flagged,
+            "hero_drop_recall_naive_primary": round(
+                hero_drop_naive_primary_flagged / hero_drop_total, 4
+            ) if hero_drop_total else 0.0,
+            "hero_drops_flagged_naive_team": hero_drop_naive_team_flagged,
+            "hero_drop_recall_naive_team": round(
+                hero_drop_naive_team_flagged / hero_drop_total, 4
+            ) if hero_drop_total else 0.0,
+            "model_flagged_rounds_at_015": model_flagged_total,
+            "model_flag_rate_at_015": round(model_flagged_total / len(test), 4) if test else 0.0,
             "model_weights": [round(float(x), 4) for x in weights],
         },
         "hazard_reduction": {

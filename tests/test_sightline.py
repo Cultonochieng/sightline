@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from dataclasses import replace
 from pathlib import Path
 from typing import Any
 
@@ -22,7 +23,7 @@ from sightline.grid_stream import (
     parse_series_envelopes,
     read_series_file,
 )
-from sightline.model import KillRecord, PlayerBuySnapshot, RoundRecord, Vec3
+from sightline.model import AbilityCastRecord, KillRecord, PlayerBuySnapshot, RoundRecord, Vec3
 from sightline.models import (
     compute_brier,
     compute_roc_auc,
@@ -521,6 +522,219 @@ def test_chronological_split_zero_series_leakage() -> None:
     assert max(s.scheduled_start for s in train) < min(s.scheduled_start for s in test)
 
 
+def test_primary_sniper_is_independent_of_current_post_buy_operator_holder() -> None:
+    def player(player_id: str, agent: str, pre_money: float, has_operator: bool) -> PlayerBuySnapshot:
+        return PlayerBuySnapshot(
+            player_id, player_id, "t2", "Bravo", "defender", agent, pre_money, 900.0,
+            False, False, 400.0, 5600.0 if has_operator else 3800.0, has_operator,
+            False, False, False, False, 0.0, 0.0,
+        )
+
+    round_template = RoundRecord(
+        series_id="template",
+        game_id="g-1",
+        map_name="ascent",
+        scheduled_start="2026-04-01T12:00:00Z",
+        event_name="Test",
+        round_number=5,
+        attacker_team_id="t1",
+        attacker_team_name="Alpha",
+        defender_team_id="t2",
+        defender_team_name="Bravo",
+    )
+    rounds = [
+        replace(
+            round_template,
+            series_id="series-a",
+            players=[player("p1", "omen", 8000.0, True), player("p2", "jett", 2200.0, False)],
+        ),
+        replace(
+            round_template,
+            series_id="series-b",
+            players=[player("p1", "omen", 8000.0, False), player("p2", "jett", 2200.0, True)],
+        ),
+    ]
+
+    from sightline.models import extract_team_round_samples
+
+    samples = [next(s for s in extract_team_round_samples([r]) if s.team_id == "t2") for r in rounds]
+    assert samples[0].sniper_credits == samples[1].sniper_credits == 2200.0
+    assert samples[0].max_teammate_credits == samples[1].max_teammate_credits == 8000.0
+    assert samples[0].had_operator == 1
+    assert samples[1].had_operator == 1
+
+
+def test_primary_sniper_uses_earlier_operator_round_history() -> None:
+    def player(player_id: str, agent: str, pre_money: float, has_operator: bool) -> PlayerBuySnapshot:
+        return PlayerBuySnapshot(
+            player_id, player_id, "t2", "Bravo", "defender", agent, pre_money, 900.0,
+            False, False, 400.0, 5600.0 if has_operator else 3800.0, has_operator,
+            False, False, False, False, 0.0, 0.0,
+        )
+
+    rounds = [
+        RoundRecord(
+            series_id="history",
+            game_id="g-1",
+            map_name="ascent",
+            scheduled_start="2026-04-01T12:00:00Z",
+            event_name="Test",
+            round_number=round_number,
+            attacker_team_id="t1",
+            attacker_team_name="Alpha",
+            defender_team_id="t2",
+            defender_team_name="Bravo",
+            players=[player("p1", "omen", 2200.0, has_operator), player("p2", "jett", 8000.0, False)],
+        )
+        for round_number, has_operator in ((3, True), (4, True))
+    ]
+    rounds.append(
+        RoundRecord(
+            series_id="history",
+            game_id="g-1",
+            map_name="ascent",
+            scheduled_start="2026-04-01T12:00:00Z",
+            event_name="Test",
+            round_number=5,
+            attacker_team_id="t1",
+            attacker_team_name="Alpha",
+            defender_team_id="t2",
+            defender_team_name="Bravo",
+            players=[player("p1", "omen", 2200.0, False), player("p2", "jett", 8000.0, True)],
+        )
+    )
+
+    from sightline.models import extract_team_round_samples
+
+    sample = next(s for s in extract_team_round_samples(rounds) if s.round_number == 5 and s.team_id == "t2")
+    assert sample.sniper_credits == 2200.0
+    assert sample.max_teammate_credits == 8000.0
+
+
+def test_retained_operator_takes_precedence_over_prior_holder_history() -> None:
+    def player(
+        player_id: str,
+        agent: str,
+        pre_money: float,
+        has_operator: bool,
+        retained_op: bool = False,
+    ) -> PlayerBuySnapshot:
+        return PlayerBuySnapshot(
+            player_id, player_id, "t2", "Bravo", "defender", agent, pre_money, 900.0,
+            retained_op, False, 400.0, 5600.0 if has_operator or retained_op else 3800.0,
+            has_operator or retained_op, False, False, False, False, 0.0, 0.0,
+        )
+
+    common = {
+        "series_id": "retained",
+        "game_id": "g-1",
+        "map_name": "ascent",
+        "scheduled_start": "2026-04-01T12:00:00Z",
+        "event_name": "Test",
+        "attacker_team_id": "t1",
+        "attacker_team_name": "Alpha",
+        "defender_team_id": "t2",
+        "defender_team_name": "Bravo",
+    }
+    rounds = [
+        RoundRecord(
+            **common,
+            round_number=3,
+            players=[player("p1", "omen", 2200.0, True), player("p2", "jett", 8000.0, False)],
+        ),
+        RoundRecord(
+            **common,
+            round_number=5,
+            players=[
+                player("p1", "omen", 2200.0, False),
+                player("p2", "jett", 8000.0, True, retained_op=True),
+            ],
+        ),
+    ]
+
+    from sightline.models import extract_team_round_samples
+
+    sample = next(s for s in extract_team_round_samples(rounds) if s.round_number == 5 and s.team_id == "t2")
+    assert sample.sniper_credits == 8000.0
+    assert sample.retained_op == 1
+
+
+def test_prior_operator_history_includes_non_sampled_pistol_rounds() -> None:
+    def player(player_id: str, agent: str, pre_money: float, has_operator: bool) -> PlayerBuySnapshot:
+        return PlayerBuySnapshot(
+            player_id, player_id, "t2", "Bravo", "defender", agent, pre_money, 900.0,
+            False, False, 400.0, 5600.0 if has_operator else 3800.0, has_operator,
+            False, False, False, False, 0.0, 0.0,
+        )
+
+    common = {
+        "series_id": "pistol-history",
+        "game_id": "g-1",
+        "map_name": "ascent",
+        "scheduled_start": "2026-04-01T12:00:00Z",
+        "event_name": "Test",
+        "attacker_team_id": "t1",
+        "attacker_team_name": "Alpha",
+        "defender_team_id": "t2",
+        "defender_team_name": "Bravo",
+    }
+    rounds = [
+        RoundRecord(
+            **common,
+            round_number=13,
+            players=[player("p1", "omen", 2200.0, True), player("p2", "jett", 8000.0, False)],
+        ),
+        RoundRecord(
+            **common,
+            round_number=14,
+            players=[player("p1", "omen", 2200.0, False), player("p2", "jett", 8000.0, True)],
+        ),
+    ]
+
+    from sightline.models import extract_team_round_samples
+
+    sample = next(s for s in extract_team_round_samples(rounds) if s.round_number == 14 and s.team_id == "t2")
+    assert sample.sniper_credits == 2200.0
+
+
+def test_operator_occlusion_classification_does_not_depend_on_first_blood() -> None:
+    players = [
+        PlayerBuySnapshot("p1", "Sniper", "t2", "Bravo", "defender", "jett", 5200.0, 900.0, False, False, 400.0, 5600.0, True, False, False, False, False, 0.0, 0.0),
+    ]
+    cast = AbilityCastRecord(
+        1.0, "cast-1", "enemy", "t1", "attacker", "recon", "signature",
+        Vec3(0.0, 0.0, 0.0), Vec3(1.0, 0.0, 0.0), Vec3(0.0, 0.0, 0.0),
+        "ok", False, True, 0.0, 0.0, 0.0, 1,
+    )
+
+    def hazard_summary(kills: list[KillRecord]) -> dict[str, Any]:
+        round_record = RoundRecord(
+            series_id="hazard",
+            game_id="g-1",
+            map_name="ascent",
+            scheduled_start="2026-04-01T12:00:00Z",
+            event_name="Test",
+            round_number=5,
+            attacker_team_id="t1",
+            attacker_team_name="Alpha",
+            defender_team_id="t2",
+            defender_team_name="Bravo",
+            players=players,
+            kills=kills,
+            casts=[cast],
+        )
+        return run_full_validation([round_record])["hazard_reduction"]
+
+    operator_first_blood = KillRecord(
+        8.5, "p1", "Sniper", "t2", "defender", "enemy", "t1", "operator",
+        3000.0, 0.0, 3500.0, 0.0, True,
+    )
+    with_operator_first_blood = hazard_summary([operator_first_blood])
+    without_operator_first_blood = hazard_summary([])
+    assert with_operator_first_blood["occluded_rounds"] == without_operator_first_blood["occluded_rounds"]
+    assert with_operator_first_blood["dry_peek_rounds"] == without_operator_first_blood["dry_peek_rounds"]
+
+
 def test_held_out_irls_beats_naive_4700_and_flags_hero_drops() -> None:
     rng = np.random.default_rng(42)
     rounds: list[RoundRecord] = []
@@ -573,7 +787,8 @@ def test_held_out_irls_beats_naive_4700_and_flags_hero_drops() -> None:
     assert val["held_out_brier_model"] < val["held_out_brier_naive_4700"]
     assert val["held_out_auc_model"] > val["held_out_auc_naive_4700"]
     assert val["hero_drops_in_test"] > 0
-    assert val["hero_drops_flagged_model"] > val["hero_drops_flagged_naive"]
+    assert val["hero_drops_flagged_model"] > val["hero_drops_flagged_naive_primary"]
+    assert 0.0 <= val["model_flag_rate_at_015"] <= 1.0
 
 
 def test_wilson_ci_95_bounds_and_monotonicity() -> None:

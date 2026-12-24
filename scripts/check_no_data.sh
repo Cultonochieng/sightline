@@ -4,7 +4,7 @@ set -euo pipefail
 REPO_ROOT="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
 cd "$REPO_ROOT"
 
-PATTERN='\.(zst|jsonl|parquet|sqlite|duckdb|map)$|stl-hackathon-2026-grid-starter|web/public/data/real|/\.env|^\.env|AGENTS\.md|CLAUDE\.md|\.junie/|\.air/'
+PATTERN='\.(zst|jsonl|parquet|sqlite|duckdb|map)$|stl-hackathon-2026-grid-starter|web/public/data/real|/\.env|^\.env'
 
 if git rev-parse --is-inside-work-tree >/dev/null 2>&1; then
   TRACKED_HITS="$(git ls-files | grep -Ei "$PATTERN" || true)"
@@ -31,4 +31,4 @@ if [ -n "$STAGED_OR_LOCAL" ]; then
   exit 1
 fi
 
-echo "OK: Zero GRID raw data files, secrets, sourcemaps, or forbidden artifacts found."
+echo "OK: No GRID raw data files, secrets, or forbidden data artifacts found."

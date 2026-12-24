@@ -1,6 +1,6 @@
 # SightLine methodology and mathematical specification
 
-SightLine is a deterministic VALORANT Operator profiling and 3D utility counter-clear engine. Every calculation across the Python streaming pipeline and the 32 KB Rust WebAssembly kernel uses explicit closed-form geometry, physics integration, and classical statistics. No large language model, generative AI API, or opaque black-box service runs anywhere in the stack.
+SightLine is a deterministic VALORANT Operator profiling and 3D utility counter-clear engine. Every calculation across the Python streaming pipeline and the 32 KB Rust WebAssembly kernel uses explicit geometry, physics integration, and classical statistics. The product runtime does not call an LLM, generative AI API, chatbot, or external prediction service.
 
 ## 1. Official Cloud9 x GRID stream hygiene
 
@@ -20,6 +20,8 @@ During ingestion, `sightline.grid_stream` detects Hero-Drops in two complementar
 - Explicit transfer: `player-dropped-item` (`operator` or `outlaw`) followed by `player-pickedUp-item` by a different player on the same team before `round-ended-freezetime`.
 - Bank-verified inference: a player who did not carry an Operator from the prior round (`retained_op == False`) ends freeze-time holding one despite entering freeze-time with `0 < pre_money < 4700`.
 
+For forecasting, the designated sniper is selected using freeze-time inventory and prior rounds only. A player carrying a retained Operator is selected first. Otherwise, SightLine selects the teammate with the most Operator-holding rounds earlier in the same series, breaking ties by sniper-agent and current pre-buy credits; if nobody has prior Operator history, sniper-agent and pre-buy credits decide. The current round's post-buy `has_operator` is the target, never a selection feature.
+
 ### Empirical-Bayes shrinkage for small samples
 
 Small map-specific sample sizes (for instance, a new roster with only 12 defender rounds on a map) produce noisy raw Operator rates. SightLine shrinks every team-side prior toward the league map-side prior `p_league` using pseudocount `k = 12`:
@@ -34,11 +36,15 @@ Every proportion shown in the console and call sheet carries a 95% Wilson score 
 
 To validate forecasting power honestly without temporal leakage, `sightline.models.split_series_chronologically` sorts series strictly by `scheduled_start` and assigns the first 70% of series to training and the final 30% of series to held-out evaluation. No `series_id` ever spans both splits, and Empirical-Bayes priors are estimated strictly on the training split.
 
-Model weights are solved deterministically using damped L2-regularized Newton-IRLS (`l2_reg = 1.5`) in pure NumPy over 10 pre-barrier features: intercept, sniper self-afford indicator (`>= 4,700 cr`), sniper credit surplus above 4,700, teammate Hero-Drop afford indicator (`sniper < 4,700` and `max_teammate >= 4,700`), teammate surplus, normalized combined team bank, defender-side indicator, retained Operator carryover, mobility ultimate readiness, and shrunk team-side prior. Held-out performance is scored by Brier score, rank-based ROC-AUC (Mann-Whitney U), 8-bin Expected Calibration Error (ECE), and Hero-Drop recall against the naive `>= 4,700` baseline.
+Model weights are solved deterministically using damped L2-regularized Newton-IRLS (`l2_reg = 1.5`) in pure NumPy over 10 features known at freeze-time: intercept, designated-sniper affordability (`>= 4,700 cr`), sniper credit surplus, teammate affordability, teammate surplus, normalized team bank, defender-side indicator, retained Operator, mobility ultimate readiness, and a team-side prior learned from training rounds only. Current-round `has_operator` is the target and is not a feature. Held-out performance is scored by Brier score, rank-based ROC-AUC (Mann-Whitney U), 8-bin Expected Calibration Error (ECE), and Hero-Drop recall. The report compares recall to both the designated-sniper affordability rule and the broader any-teammate affordability rule, and includes the model's overall flag rate at `p >= 0.15`.
 
-The Rust/Wasm interactive forecaster (`forecast_operator_buy` in `crates/sightline-core/src/lib.rs`) also scores Outlaw half-armor punisher probability (`2,400 cr`) on bonus rounds (rounds 2 to 4 and 14 to 16) and enforces a strict zero floor on pistol rounds (rounds 1 and 13).
+The Rust/Wasm interactive forecaster (`forecast_operator_buy` in `crates/sightline-core/src/lib.rs`) also scores Outlaw half-armor punisher probability (`2,400 cr`) on bonus rounds (rounds 2 to 4 and 14 to 16) and enforces a strict zero floor on pistol rounds (rounds 1 and 13). Its slider coefficients are fixed and hand-set; the offline Newton-IRLS fit reported above is not loaded into the browser.
 
-## 3. 3D-to-2D utility landing reconstruction
+## 3. Nearby-utility first-blood comparison
+
+For each Operator holder, the descriptive classifier marks a round as utility-nearby when an enemy mechanic-1 or mechanic-2 cast occurred before the first kill and the reconstructed landing point is within 1,200 cm of the holder's starting position. A cast timestamp does not prove the ability had landed or was active before the kill, and this proxy does not account for line of sight. The comparison is observational: the 95% Wilson intervals overlap overall, rates are nearly equal, and the nearby-utility group has a higher first-blood rate on 7 of 13 maps. It should not be presented as evidence that utility causes safer peeks.
+
+## 4. 3D-to-2D utility landing reconstruction
 
 Cloud9's official ability supplement provides 3D caster kinematics (`position`, unit `view`, and `velocity` in centimetres) at the instant of cast, but omits where the ability lands. SightLine reconstructs landing coordinates deterministically in both Python (`sightline/ballistics.py`) and Rust/Wasm (`crates/sightline-core/src/lib.rs`).
 
@@ -60,7 +66,7 @@ Surface fidelity is verified per map via leave-one-out cross-validation RMSE (`e
 3. Choke dome smokes (`mechanic = 2`, Omen, Brimstone, Astra, Clove): snaps onto the highest-weighted corridor choke saddle inside a forward 18-degree horizontal aim cone (`cos >= cos(18 deg)`) within `[500, 3200] cm`, falling back to `1,650 cm` along horizontal aim if no choke lies in the cone.
 4. Displacement dashes (`mechanic = 3`, Jett `tail-wind`, Chamber `rendezvous`, Yoru `gatecrash`): projects along horizontal velocity when speed exceeds `50 cm/s` (else horizontal aim) to model post-shot sniper escape vectors within `2.8 s` of an Operator kill.
 
-## 4. Analytic sightline occlusion and optimal counter-clear solver
+## 5. Analytic sightline occlusion and optimal counter-clear solver
 
 An Operator kill defines a directed 2D sightline segment from sniper origin `O = (ox, oy)` to victim `T = (tx, ty)` with weight `w`.
 

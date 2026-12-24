@@ -1,6 +1,6 @@
 # JetBrains PyCharm workflow and headless inspection verification
 
-SightLine was configured, checked, and verified locally with JetBrains PyCharm Community Edition 2025.2.6.5 (`build PC-252.28539.186`, JetBrains Runtime `21.0.9+10-b1038.91 amd64`) without any AI coding plugin or agent assistant. Neither `.junie/` nor `.air/` directories exist in this repository.
+SightLine was configured, checked, and verified locally with JetBrains PyCharm Community Edition 2025.2.6.5 (`build PC-252.28539.186`, JetBrains Runtime `21.0.9+10-b1038.91 amd64`). The product runtime does not call an LLM or generative AI API.
 
 ## Shared `.idea/` project configuration
 
