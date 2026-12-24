@@ -4828,67 +4828,67 @@
   ],
   "calibration_summary": {
     "source_label": "Held-Out Forward-in-Time VCT & GC Split (817 Series, 21,446 Test Rounds)",
-    "brier_sightline": 0.0771,
-    "brier_naive_4700": 0.0914,
-    "auc_sightline": 0.9168,
-    "auc_naive_4700": 0.8403,
-    "ece": 0.0239,
+    "brier_sightline": 0.0657,
+    "brier_naive_4700": 0.0798,
+    "auc_sightline": 0.9437,
+    "auc_naive_4700": 0.8753,
+    "ece": 0.0197,
     "bins": [
       {
         "bin_low": 0.0,
         "bin_high": 0.125,
-        "predicted": 0.0281,
-        "observed": 0.0411,
-        "count": 15249
+        "predicted": 0.0225,
+        "observed": 0.0311,
+        "count": 15344
       },
       {
         "bin_low": 0.125,
         "bin_high": 0.25,
-        "predicted": 0.1825,
-        "observed": 0.2604,
-        "count": 1732
+        "predicted": 0.1788,
+        "observed": 0.2712,
+        "count": 1630
       },
       {
         "bin_low": 0.25,
         "bin_high": 0.375,
-        "predicted": 0.3143,
-        "observed": 0.3957,
-        "count": 1155
+        "predicted": 0.3138,
+        "observed": 0.3826,
+        "count": 1129
       },
       {
         "bin_low": 0.375,
         "bin_high": 0.5,
-        "predicted": 0.4308,
-        "observed": 0.4779,
-        "count": 906
+        "predicted": 0.4318,
+        "observed": 0.4706,
+        "count": 731
       },
       {
         "bin_low": 0.5,
         "bin_high": 0.625,
-        "predicted": 0.5573,
-        "observed": 0.5246,
-        "count": 467
+        "predicted": 0.5576,
+        "observed": 0.5249,
+        "count": 381
       },
       {
         "bin_low": 0.625,
         "bin_high": 0.75,
-        "predicted": 0.6705,
-        "observed": 0.6,
-        "count": 220
+        "predicted": 0.6699,
+        "observed": 0.612,
+        "count": 183
       },
       {
         "bin_low": 0.75,
         "bin_high": 0.875,
-        "predicted": 0.8132,
-        "observed": 0.8406,
-        "count": 69
+        "predicted": 0.804,
+        "observed": 0.8077,
+        "count": 26
       },
       {
         "bin_low": 0.875,
         "bin_high": 1.0,
-        "predicted": 0.9821,
-        "observed": 0.9751,
-        "count": 1648
+        "predicted": 0.9858,
+        "observed": 0.9797,
+        "count": 2022
       }
     ]
   },
